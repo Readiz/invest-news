@@ -1,123 +1,123 @@
 {
-  "updatedAt": "2026-09-24T02:50:08Z",
-  "headline": "미국의 9월 기업활동과 물가 압력이 동시에 강해지며 연준의 추가 금리 인상 기대가 커졌고, 미 국채 10년물 금리는 5%대를 유지해 글로벌 위험자산에 부담을 주고 있다. 다만 미중 무역휴전 연장 기대와 유가의 고점 이탈이 일부 완충 역할을 하는 가운데, 한국은 조선업 중심의 한미 산업협력이 부각되고 블록체인 기반 은행예금 실험도 제도권 금융에서 진전됐다.",
+  "updatedAt": "2026-12-12T10:27:24.400912Z",
   "sections": [
     {
       "id": "macro",
+      "title": "매크로",
       "items": [
         {
-          "id": "macro-global-bonds-oil-trade-20260924",
-          "title": "미 국채 5%대 여파 지속…아시아 채권 흔들리고 유가는 고점서 후퇴",
-          "source": "Reuters",
-          "publishedAt": "2026-09-24T01:48:00Z",
-          "updatedAt": "2026-09-24T02:50:08Z",
-          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-09-24/",
-          "summary": "미 10년물 국채금리가 5.11% 부근을 유지한 가운데 일본 10년물 금리는 30년 만의 최고 수준까지 올랐다. 반면 유가는 최근 고점에서 일부 밀렸고 미중 무역휴전 연장 기대가 아시아 시장의 충격을 부분적으로 완화했다.",
-          "impact": "high",
-          "region": "Global"
+          "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+          "source": "Federal Reserve",
+          "publishedAt": "2026-12-11T16:00:00Z"
         },
         {
-          "id": "macro-us-pmi-inflation-20260923",
-          "title": "미국 9월 기업활동 5년여 만에 최고…투입물가도 급등",
-          "source": "Reuters",
-          "publishedAt": "2026-09-23T13:52:00Z",
-          "updatedAt": "2026-09-24T02:50:08Z",
-          "url": "https://www.reuters.com/business/us-business-activity-more-than-five-year-high-inflation-pressures-building-2026-09-23/",
-          "summary": "S&P Global 미국 9월 종합 PMI는 58.4로 2021년 7월 이후 최고치를 기록했고 신규 주문도 2022년 3월 이후 가장 강했다. 투입가격 지수는 66.4로 거의 4년 만의 최고 수준까지 올라 성장 강세와 물가 압력이 동시에 확인됐다.",
-          "impact": "high",
-          "region": "US"
+          "title": "Frank Elderson: Interview with Milano Finanza",
+          "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+          "source": "ECB",
+          "publishedAt": "2026-12-10T07:00:00Z"
         },
         {
-          "id": "macro-fed-barr-hikes-20260923",
-          "title": "연준 바, 물가 위험 확대에 추가 금리 인상 필요성 시사",
-          "source": "Reuters",
-          "publishedAt": "2026-09-23T14:07:00Z",
-          "updatedAt": "2026-09-24T02:50:08Z",
-          "url": "https://www.reuters.com/business/feds-barr-says-further-rate-hikes-will-likely-be-needed-2026-09-23/",
-          "summary": "마이클 바 연준 이사는 물가 목표 달성 위험이 커진 반면 노동시장 위험은 줄었다며 추가 정책 조정이 필요할 가능성이 높다고 밝혔다. 강한 경기지표와 에너지 가격 상승이 겹치면서 시장의 10월 추가 인상 기대도 높아졌다.",
-          "impact": "high",
-          "region": "US"
+          "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+          "source": "Federal Reserve",
+          "publishedAt": "2026-12-10T16:45:00Z"
         },
         {
-          "id": "macro-oecd-ai-energy-outlook-20260923",
-          "title": "OECD, AI 투자가 에너지 충격 일부 상쇄…2027년 물가 전망 상향",
-          "source": "Reuters",
-          "publishedAt": "2026-09-23T08:02:00Z",
-          "updatedAt": "2026-09-24T02:50:08Z",
-          "url": "https://www.reuters.com/world/china/oecd-expects-ai-boom-help-offset-middle-east-energy-shock-now-2026-09-23/",
-          "summary": "OECD는 AI 인프라 투자를 반영해 2026년 세계 성장률 전망을 2.9%로 소폭 높였지만 2027년은 3.0%로 낮췄다. 중동발 에너지 충격이 더 오래 지속될 것으로 보면서 G20의 2027년 물가 전망도 3.6%로 상향했다.",
-          "impact": "high",
-          "region": "Global"
+          "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+          "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+          "source": "ECB",
+          "publishedAt": "2026-12-09T17:30:00Z"
         }
       ]
     },
     {
       "id": "us",
+      "title": "미국 증시",
       "items": [
         {
-          "id": "us-wall-street-yields-oil-20260923",
-          "title": "미 증시 하락…유가 상승·10년물 금리 2007년 이후 최고",
-          "source": "Reuters",
-          "publishedAt": "2026-09-23T10:07:00Z",
-          "updatedAt": "2026-09-24T02:50:08Z",
-          "url": "https://www.reuters.com/world/china/wall-st-futures-steady-with-focus-mideast-talks-us-china-summit-2026-09-23/",
-          "summary": "S&P 500은 0.75%, 나스닥은 1.13%, 다우는 0.68% 하락했다. 국제유가와 장기 국채금리가 함께 오르면서 기술주와 금리 민감 업종에 부담이 커졌고, 시장은 연준의 추가 긴축 가능성을 재평가했다.",
-          "impact": "high",
-          "region": "US"
+          "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
+          "url": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
+          "source": "CNBC",
+          "publishedAt": "2026-12-12T06:00:01Z"
         },
         {
-          "id": "us-meta-charm-muse-20260923",
-          "title": "메타, Muse 탑재 AI 기기 'Charm' 공개…AI 하드웨어 경쟁 확대",
-          "source": "Reuters",
-          "publishedAt": "2026-09-23T10:02:00Z",
-          "updatedAt": "2026-09-24T02:50:08Z",
-          "url": "https://www.reuters.com/business/meta-expected-unveil-smart-glasses-without-camera-privacy-concerns-grow-2026-09-23/",
-          "summary": "메타는 5G 연결과 소형 터치스크린을 갖춘 AI 기기 'Charm'을 공개하고 Muse AI를 스마트글라스 전반으로 확대했다. AI 비서가 스마트폰 이후의 주요 인터페이스가 될 수 있다는 기대 속에서 메타의 하드웨어·플랫폼 투자가 한층 확대됐다.",
-          "impact": "medium",
-          "region": "US"
+          "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
+          "url": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "publishedAt": "2026-12-12T02:30:00Z"
         },
         {
-          "id": "us-boeing-china-deal-20260924",
-          "title": "보잉, 미중 정상회담 앞두고 신규 대형 수주 기대 약화",
-          "source": "Reuters",
-          "publishedAt": "2026-09-24T02:27:00Z",
-          "updatedAt": "2026-09-24T02:50:08Z",
-          "url": "https://www.reuters.com/business/autos-transportation/hope-fading-new-boeing-deal-during-us-china-summit-sources-say-2026-09-24/",
-          "summary": "보잉은 미중 정상회담에서 추가 대규모 신규 주문을 확보하기보다 지난 5월 합의한 중국의 200대 구매 계약을 마무리하는 데 초점을 맞추고 있다. 무역협상의 진전 여부가 보잉의 중국 시장 회복 속도와 항공기 수주 전망에 직접 연결되는 상황이다.",
-          "impact": "medium",
-          "region": "US"
+          "title": "A pro-business mayor is shaking up France’s presidential race",
+          "url": "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html",
+          "source": "CNBC",
+          "publishedAt": "2026-12-12T06:00:01Z"
+        },
+        {
+          "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+          "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "publishedAt": "2026-12-12T02:01:00Z"
         }
       ]
     },
     {
       "id": "korea",
+      "title": "한국 증시",
       "items": [
         {
-          "id": "korea-us-shipbuilding-cooperation-20260923",
-          "title": "한미 정상, 군함 건조 협력 논의…대미 조선 투자 구체화 기대",
-          "source": "Reuters",
-          "publishedAt": "2026-09-23T22:54:00Z",
-          "updatedAt": "2026-09-24T02:50:08Z",
-          "url": "https://www.reuters.com/world/asia-pacific/south-koreas-lee-discussed-warship-construction-with-trump-south-korea-says-2026-09-23/",
-          "summary": "이재명 대통령과 도널드 트럼프 대통령은 군함 건조를 포함한 조선업 협력을 논의했고, 한국 대통령실은 한화의 필리 조선소가 미 군용 선박을 건조하게 될 것이라고 밝혔다. 3,500억달러 대미 투자 패키지 가운데 1,500억달러가 조선업에 배정돼 있어 국내 조선·방산 산업의 미국 사업 확대가 주목된다.",
-          "impact": "high",
-          "region": "KR"
+          "title": "개발협력학회 동계학술대회…\"지역 주체성·현장 중심 연대로\"",
+          "url": "https://www.yna.co.kr/view/AKR20261212043500371",
+          "source": "연합뉴스",
+          "publishedAt": "2026-12-12T09:32:04Z"
+        },
+        {
+          "title": "조윤남 \"삼전 최저점 부근…진짜 매수는 내년 1분기부터\"",
+          "url": "https://www.hankyung.com/article/202612087347i",
+          "source": "한국경제",
+          "publishedAt": "2026-12-12T07:00:02Z"
+        },
+        {
+          "title": "전북대, '서울대 10개 만들기' 추가 선정 촉구 서명운동 나선다",
+          "url": "https://www.yna.co.kr/view/AKR20261212036100055",
+          "source": "연합뉴스",
+          "publishedAt": "2026-12-12T06:22:59Z"
+        },
+        {
+          "title": "313억이 44억으로 '폭삭'…'SK하닉 2배' 베팅 개미들 결국 [이수의 ETF줌인]",
+          "url": "https://www.hankyung.com/article/2026121148396",
+          "source": "한국경제",
+          "publishedAt": "2026-12-12T06:00:04Z"
         }
       ]
     },
     {
       "id": "crypto",
+      "title": "암호화폐",
       "items": [
         {
-          "id": "crypto-uk-tokenised-deposits-20260923",
-          "title": "영국 대형은행, 세계 첫 은행간 토큰화 예금 거래 완료",
-          "source": "Reuters",
-          "publishedAt": "2026-09-23T23:04:00Z",
-          "updatedAt": "2026-09-24T02:50:08Z",
-          "url": "https://www.reuters.com/business/finance/uk-banks-make-first-interbank-transactions-using-tokenised-deposits-2026-09-23/",
-          "summary": "영국 대형은행들은 블록체인을 이용한 은행간 토큰화 예금 거래와 주택담보대출 결제 실험을 완료했다. 영란은행이 민간 스테이블코인보다 은행권 토큰화 예금 실험을 선호하는 가운데, 상업은행 화폐의 온체인 결제 모델이 실제 금융거래 단계로 진전됐다.",
-          "impact": "high",
-          "region": "Global"
+          "title": "After AI ate the seed funding, crypto venture faces 2027 reckoning",
+          "url": "https://www.coindesk.com/business/2026/12/11/after-ai-ate-the-seed-funding-crypto-venture-faces-2027-reckoning",
+          "source": "CoinDesk",
+          "publishedAt": "2026-12-11T23:38:01Z"
+        },
+        {
+          "title": "AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027",
+          "url": "https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027",
+          "source": "CoinDesk",
+          "publishedAt": "2026-12-11T19:29:53Z"
+        },
+        {
+          "title": "Kraken owner Payward offered to buy FalconX for around $2 billion last year",
+          "url": "https://www.coindesk.com/business/2026/12/07/kraken-owner-payward-offered-to-buy-falconx-for-around-usd2-billion-last-year",
+          "source": "CoinDesk",
+          "publishedAt": "2026-12-11T16:03:00Z"
+        },
+        {
+          "title": "AI is solving the math that once seemed impossible. What does that mean for Bitcoin in 2027?",
+          "url": "https://www.coindesk.com/tech/2026/12/11/ai-is-solving-the-math-that-once-seemed-impossible-what-does-that-mean-for-bitcoin-in-2027",
+          "source": "CoinDesk",
+          "publishedAt": "2026-12-11T15:54:34Z"
         }
       ]
     }
