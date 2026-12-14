@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T09:44:21.230284Z",
+  "updatedAt": "2026-12-14T10:05:02.750913Z",
   "sections": [
     {
       "id": "macro",
@@ -10,12 +10,6 @@
           "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
           "source": "Federal Reserve",
           "publishedAt": "2026-12-11T16:00:00Z"
-        },
-        {
-          "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
-          "source": "Federal Reserve",
-          "publishedAt": "2026-12-10T16:45:00Z"
         }
       ]
     },
@@ -24,28 +18,28 @@
       "title": "미국 증시",
       "items": [
         {
-          "title": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
-          "url": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
+          "title": "UK says Russia ‘almost certainly’ behind energy cyberattack",
+          "url": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
           "source": "CNBC",
-          "publishedAt": "2026-12-13T06:00:01Z"
+          "publishedAt": "2026-12-14T09:53:41Z"
+        },
+        {
+          "title": "The Triple-A slice of a bond is supposed to be Wall Street’s safest bet. A struggling Syracuse mall proves otherwise.",
+          "url": "https://www.marketwatch.com/story/the-triple-a-slice-of-a-bond-is-supposed-to-be-wall-streets-safest-bet-a-struggling-syracuse-mall-proves-otherwise-7649a10f?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "publishedAt": "2026-12-14T09:49:00Z"
+        },
+        {
+          "title": "US Treasurys edge higher as investors weigh further rates hikes",
+          "url": "https://www.cnbc.com/2026/12/14/treasury-yields-bonds-fed.html",
+          "source": "CNBC",
+          "publishedAt": "2026-12-14T09:27:04Z"
         },
         {
           "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
           "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
           "source": "MarketWatch",
-          "publishedAt": "2026-12-12T23:00:00Z"
-        },
-        {
-          "title": "Auto industry slump gives booming defense sector a hiring boost",
-          "url": "https://www.cnbc.com/2026/12/13/auto-slump-defense-renk.html",
-          "source": "CNBC",
-          "publishedAt": "2026-12-13T06:00:01Z"
-        },
-        {
-          "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-          "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-          "source": "MarketWatch",
-          "publishedAt": "2026-12-12T22:45:00Z"
+          "publishedAt": "2026-12-13T18:15:00Z"
         }
       ]
     },
@@ -54,28 +48,28 @@
       "title": "한국 증시",
       "items": [
         {
-          "title": "국민의힘 경남도당 \"부산·경남은행 합병반대…독립성 보장해야\"",
-          "url": "https://www.yna.co.kr/view/AKR20261213038000052",
+          "title": "[인사] 현대해상",
+          "url": "https://www.yna.co.kr/view/AKR20261214165400002",
           "source": "연합뉴스",
-          "publishedAt": "2026-12-13T07:11:08Z"
+          "publishedAt": "2026-12-14T09:20:14Z"
         },
         {
-          "title": "한공회 '올해의 기자상'에 한경 최석철 기자",
-          "url": "https://www.hankyung.com/article/2026121366871",
+          "title": "ETF '대규모 물갈이' 예고 [한경 프리미엄9 TODAY]",
+          "url": "https://www.hankyung.com/article/2026121493591",
           "source": "한국경제",
-          "publishedAt": "2026-12-13T08:17:04Z"
+          "publishedAt": "2026-12-14T09:02:51Z"
         },
         {
-          "title": "[게시판] 무보, '안심 수출 파트너스 DAY' 행사",
-          "url": "https://www.yna.co.kr/view/AKR20261213035900003",
+          "title": "GC녹십자 계열사 대표, 직원들에 폭언 논란…\"사실관계 확인중\"",
+          "url": "https://www.yna.co.kr/view/AKR20261214163000017",
           "source": "연합뉴스",
-          "publishedAt": "2026-12-13T06:25:54Z"
+          "publishedAt": "2026-12-14T09:11:05Z"
         },
         {
-          "title": "\"1만피는 간다더니 왜 이래\"…갑자기 말 바꾼 증권가 [투자톡]",
-          "url": "https://www.hankyung.com/article/2026121151936",
+          "title": "AI보안위협에 한 달새 2배 오른 보안주…신기루일까 신대륙일까",
+          "url": "https://www.hankyung.com/article/202612148609i",
           "source": "한국경제",
-          "publishedAt": "2026-12-13T07:00:01Z"
+          "publishedAt": "2026-12-14T07:58:45Z"
         }
       ]
     },
@@ -84,28 +78,28 @@
       "title": "암호화폐",
       "items": [
         {
-          "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
-          "url": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
+          "title": "AI chip-backed debt climbs to $232 billion as tech stocks tumble",
+          "url": "https://www.coindesk.com/markets/2026/12/14/ai-chip-backed-debt-climbs-to-usd232-billion-as-tech-stocks-tumble",
           "source": "CoinDesk",
-          "publishedAt": "2026-12-12T18:55:27Z"
+          "publishedAt": "2026-12-14T09:14:58Z"
         },
         {
-          "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
-          "url": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
+          "title": "Bitcoin block packs 11,423 transactions, most since 2015, yet generates just $80 in fees",
+          "url": "https://www.coindesk.com/markets/2026/12/14/bitcoin-block-packs-11-423-transactions-most-since-2015-yet-generates-just-usd80-in-fees",
           "source": "CoinDesk",
-          "publishedAt": "2026-12-12T17:43:48Z"
+          "publishedAt": "2026-12-14T07:54:15Z"
         },
         {
-          "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
-          "url": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
+          "title": "Bitcoin’s forced selling is over, says analyst who called the crash from $126,000",
+          "url": "https://www.coindesk.com/markets/2026/12/14/bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash-from-usd126-000",
           "source": "CoinDesk",
-          "publishedAt": "2026-12-12T17:16:39Z"
+          "publishedAt": "2026-12-14T06:29:54Z"
         },
         {
-          "title": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo",
-          "url": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
+          "title": "Bitcoin's 'SHRINCS' quantum plan could actually shrink wallet security, one crypto CEO warns",
+          "url": "https://www.coindesk.com/tech/2026/12/14/bitcoin-s-shrincs-quantum-plan-could-actually-shrink-wallet-security-one-crypto-ceo-warns",
           "source": "CoinDesk",
-          "publishedAt": "2026-12-12T16:55:48Z"
+          "publishedAt": "2026-12-14T05:16:13Z"
         }
       ]
     }
