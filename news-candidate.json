@@ -1,15 +1,21 @@
 {
-  "updatedAt": "2026-12-14T10:05:02.750913Z",
+  "updatedAt": "2026-12-15T16:07:47.329175Z",
   "sections": [
     {
       "id": "macro",
       "title": "매크로",
       "items": [
         {
-          "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
-          "source": "Federal Reserve",
-          "publishedAt": "2026-12-11T16:00:00Z"
+          "title": "ECB selects design for new euro banknotes",
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+          "source": "ECB",
+          "publishedAt": "2026-12-14T16:40:00Z"
+        },
+        {
+          "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+          "source": "ECB",
+          "publishedAt": "2026-12-14T15:00:00Z"
         }
       ]
     },
@@ -18,28 +24,28 @@
       "title": "미국 증시",
       "items": [
         {
-          "title": "UK says Russia ‘almost certainly’ behind energy cyberattack",
-          "url": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
+          "title": "Layoff and buyout packages are shrinking: How workers can negotiate better terms",
+          "url": "https://www.cnbc.com/2026/12/15/how-to-negotiate-severance-package.html",
           "source": "CNBC",
-          "publishedAt": "2026-12-14T09:53:41Z"
+          "publishedAt": "2026-12-15T15:52:18Z"
         },
         {
-          "title": "The Triple-A slice of a bond is supposed to be Wall Street’s safest bet. A struggling Syracuse mall proves otherwise.",
-          "url": "https://www.marketwatch.com/story/the-triple-a-slice-of-a-bond-is-supposed-to-be-wall-streets-safest-bet-a-struggling-syracuse-mall-proves-otherwise-7649a10f?mod=mw_rss_topstories",
+          "title": "Principal Financial’s 401(k) plans are back online following cybersecurity outage",
+          "url": "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories",
           "source": "MarketWatch",
-          "publishedAt": "2026-12-14T09:49:00Z"
+          "publishedAt": "2026-12-15T15:47:00Z"
         },
         {
-          "title": "US Treasurys edge higher as investors weigh further rates hikes",
-          "url": "https://www.cnbc.com/2026/12/14/treasury-yields-bonds-fed.html",
+          "title": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
+          "url": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
           "source": "CNBC",
-          "publishedAt": "2026-12-14T09:27:04Z"
+          "publishedAt": "2026-12-15T15:45:20Z"
         },
         {
-          "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-          "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+          "title": "Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts",
+          "url": "https://www.marketwatch.com/story/broadcoms-stock-is-this-analysts-top-chip-pick-as-anthropic-and-openai-spend-enormous-amounts-b2405818?mod=mw_rss_topstories",
           "source": "MarketWatch",
-          "publishedAt": "2026-12-13T18:15:00Z"
+          "publishedAt": "2026-12-15T15:28:00Z"
         }
       ]
     },
@@ -48,28 +54,28 @@
       "title": "한국 증시",
       "items": [
         {
-          "title": "[인사] 현대해상",
-          "url": "https://www.yna.co.kr/view/AKR20261214165400002",
+          "title": "강호동 농협중앙회장, 한국협동조합협의회장 취임",
+          "url": "https://www.yna.co.kr/view/AKR20261215181400030",
           "source": "연합뉴스",
-          "publishedAt": "2026-12-14T09:20:14Z"
+          "publishedAt": "2026-12-15T11:48:36Z"
         },
         {
-          "title": "ETF '대규모 물갈이' 예고 [한경 프리미엄9 TODAY]",
-          "url": "https://www.hankyung.com/article/2026121493591",
+          "title": "'악명 높은 침체 신호' 가동 직전…'무서운 경고' 나왔다 [분석+]",
+          "url": "https://www.hankyung.com/article/2026121512286",
           "source": "한국경제",
-          "publishedAt": "2026-12-14T09:02:51Z"
+          "publishedAt": "2026-12-15T13:00:02Z"
         },
         {
-          "title": "GC녹십자 계열사 대표, 직원들에 폭언 논란…\"사실관계 확인중\"",
-          "url": "https://www.yna.co.kr/view/AKR20261214163000017",
+          "title": "'비상경영' 대동, 서울사무소·임직원용 사택 매각 추진",
+          "url": "https://www.yna.co.kr/view/AKR20261215181600030",
           "source": "연합뉴스",
-          "publishedAt": "2026-12-14T09:11:05Z"
+          "publishedAt": "2026-12-15T11:48:16Z"
         },
         {
-          "title": "AI보안위협에 한 달새 2배 오른 보안주…신기루일까 신대륙일까",
-          "url": "https://www.hankyung.com/article/202612148609i",
+          "title": "'5천피' 간신히 지켜냈는데…개미들 술렁이게 한 보고서 [분석+]",
+          "url": "https://www.hankyung.com/article/2026121515366",
           "source": "한국경제",
-          "publishedAt": "2026-12-14T07:58:45Z"
+          "publishedAt": "2026-12-15T11:00:04Z"
         }
       ]
     },
@@ -78,28 +84,28 @@
       "title": "암호화폐",
       "items": [
         {
-          "title": "AI chip-backed debt climbs to $232 billion as tech stocks tumble",
-          "url": "https://www.coindesk.com/markets/2026/12/14/ai-chip-backed-debt-climbs-to-usd232-billion-as-tech-stocks-tumble",
+          "title": "Saylor's Strategy acknowledges mistakes: 'We did over-issue STRC'",
+          "url": "https://www.coindesk.com/markets/2026/12/15/saylor-s-strategy-acknowledges-mistakes-we-did-over-issue-strc",
           "source": "CoinDesk",
-          "publishedAt": "2026-12-14T09:14:58Z"
+          "publishedAt": "2026-12-15T14:55:50Z"
         },
         {
-          "title": "Bitcoin block packs 11,423 transactions, most since 2015, yet generates just $80 in fees",
-          "url": "https://www.coindesk.com/markets/2026/12/14/bitcoin-block-packs-11-423-transactions-most-since-2015-yet-generates-just-usd80-in-fees",
+          "title": "Treasury's financial surveillance dragnet just hit a wall",
+          "url": "https://www.coindesk.com/opinion/2026/12/15/treasury-s-financial-surveillance-dragnet-just-hit-a-wall",
           "source": "CoinDesk",
-          "publishedAt": "2026-12-14T07:54:15Z"
+          "publishedAt": "2026-12-15T14:00:00Z"
         },
         {
-          "title": "Bitcoin’s forced selling is over, says analyst who called the crash from $126,000",
-          "url": "https://www.coindesk.com/markets/2026/12/14/bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash-from-usd126-000",
+          "title": "Kraken pulls backing from $345 million SPAC that relied on its crypto industry connections",
+          "url": "https://www.coindesk.com/business/2026/12/15/kraken-pulls-backing-from-usd345-million-spac-that-relied-on-its-crypto-industry-connections",
           "source": "CoinDesk",
-          "publishedAt": "2026-12-14T06:29:54Z"
+          "publishedAt": "2026-12-15T13:03:45Z"
         },
         {
-          "title": "Bitcoin's 'SHRINCS' quantum plan could actually shrink wallet security, one crypto CEO warns",
-          "url": "https://www.coindesk.com/tech/2026/12/14/bitcoin-s-shrincs-quantum-plan-could-actually-shrink-wallet-security-one-crypto-ceo-warns",
+          "title": "Australia sold half its gold, and that makes bitcoin's future at central banks look shakier",
+          "url": "https://www.coindesk.com/daybook-us/2026/12/15/australia-sold-half-its-gold-and-that-makes-bitcoin-s-future-at-central-banks-look-shakier",
           "source": "CoinDesk",
-          "publishedAt": "2026-12-14T05:16:13Z"
+          "publishedAt": "2026-12-15T12:15:00Z"
         }
       ]
     }
