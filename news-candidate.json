@@ -1,21 +1,27 @@
 {
-  "updatedAt": "2026-12-17T02:38:04.927753Z",
+  "updatedAt": "2026-12-17T15:15:31.787342Z",
   "sections": [
     {
       "id": "macro",
       "title": "매크로",
       "items": [
         {
+          "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
+          "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+          "source": "ECB",
+          "publishedAt": "2026-12-17T14:00:00Z"
+        },
+        {
+          "title": "Monetary policy decisions",
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+          "source": "ECB",
+          "publishedAt": "2026-12-17T13:15:00Z"
+        },
+        {
           "title": "ECB selects design for new euro banknotes",
           "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
           "source": "ECB",
           "publishedAt": "2026-12-14T16:40:00Z"
-        },
-        {
-          "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
-          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
-          "source": "ECB",
-          "publishedAt": "2026-12-14T15:00:00Z"
         }
       ]
     },
@@ -24,28 +30,28 @@
       "title": "미국 증시",
       "items": [
         {
-          "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
-          "url": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
+          "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+          "url": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
           "source": "CNBC",
-          "publishedAt": "2026-12-17T02:09:37Z"
+          "publishedAt": "2026-12-17T15:11:08Z"
         },
         {
-          "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-          "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+          "title": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
+          "url": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
           "source": "MarketWatch",
-          "publishedAt": "2026-12-17T01:30:00Z"
+          "publishedAt": "2026-12-17T15:10:00Z"
         },
         {
-          "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-          "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+          "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+          "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
           "source": "CNBC",
-          "publishedAt": "2026-12-17T01:39:29Z"
+          "publishedAt": "2026-12-17T15:09:51Z"
         },
         {
-          "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
-          "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+          "title": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
+          "url": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
           "source": "MarketWatch",
-          "publishedAt": "2026-12-17T01:16:00Z"
+          "publishedAt": "2026-12-17T15:08:00Z"
         }
       ]
     },
@@ -54,28 +60,28 @@
       "title": "한국 증시",
       "items": [
         {
-          "title": "삼성웰스토리, 태국 플라잉구스 소스 2종 국내 단독 공급",
-          "url": "https://www.yna.co.kr/view/AKR20261217040800030",
+          "title": "HK이노엔, 유럽 47개국에 케이캡 기술수출…7천600억원 규모",
+          "url": "https://www.yna.co.kr/view/AKR20261217186300017",
           "source": "연합뉴스",
-          "publishedAt": "2026-12-17T02:31:20Z"
+          "publishedAt": "2026-12-17T11:53:59Z"
         },
         {
-          "title": "중국서 터진 악재에 휘청…오히려 '저평가 매력' 부각",
-          "url": "https://www.hankyung.com/article/202612175520i",
+          "title": "AI 신사업으로 승부수 던졌는데…네카오 개미 속 타는 이유 [분석+]",
+          "url": "https://www.hankyung.com/article/2026121768026",
           "source": "한국경제",
-          "publishedAt": "2026-12-17T01:12:47Z"
+          "publishedAt": "2026-12-17T13:00:02Z"
         },
         {
-          "title": "트럼프 얼굴 새긴 금화 47개, 경매서 102억원에 팔려",
-          "url": "https://www.yna.co.kr/view/AKR20261217082800009",
+          "title": "뉴라이즌, UNIST에 청년 창업 발전 기금 5천만원 기탁",
+          "url": "https://www.yna.co.kr/view/AKR20261217180900057",
           "source": "연합뉴스",
-          "publishedAt": "2026-12-17T02:28:05Z"
+          "publishedAt": "2026-12-17T10:10:47Z"
         },
         {
-          "title": "한국 증시 30일 폐장…내년 1월4일 오전 10시 개장",
-          "url": "https://www.hankyung.com/article/2026121757076",
+          "title": "빌 애크먼 “美 주식 터무니없이 싸다”…기술주에 몰리는 저가 매수세 [월가 업&다운]",
+          "url": "https://www.hankyung.com/article/202612177480i",
           "source": "한국경제",
-          "publishedAt": "2026-12-17T01:12:25Z"
+          "publishedAt": "2026-12-17T12:58:22Z"
         }
       ]
     },
@@ -84,28 +90,28 @@
       "title": "암호화폐",
       "items": [
         {
-          "title": "Next U.S. House Speaker pushing AI bill of rights that starts with power to switch it off",
-          "url": "https://www.coindesk.com/policy/2026/12/16/next-u-s-house-speaker-pushing-ai-bill-of-rights-that-starts-with-power-to-switch-it-off",
+          "title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
+          "url": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
           "source": "CoinDesk",
-          "publishedAt": "2026-12-16T21:13:58Z"
+          "publishedAt": "2026-12-17T13:00:00Z"
         },
         {
-          "title": "U.S. Senator Sherrod Brown wins leadership of Senate panel overseeing CFTC",
-          "url": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-sherrod-brown-wins-leadership-of-senate-panel-overseeing-cftc",
+          "title": "Bitcoin's scariest signal is here and it has a bullish history",
+          "url": "https://www.coindesk.com/daybook-us/2026/12/17/bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history",
           "source": "CoinDesk",
-          "publishedAt": "2026-12-16T18:50:08Z"
+          "publishedAt": "2026-12-17T12:22:17Z"
         },
         {
-          "title": "For the first time in three years, bitcoin is falling harder than other coins",
-          "url": "https://www.coindesk.com/markets/2026/12/16/for-the-first-time-in-three-years-bitcoin-is-falling-harder-than-other-coins",
+          "title": "Live updates: Bitcoin reclaims $46,000 as markets go to risk-on mode on Thursday",
+          "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
           "source": "CoinDesk",
-          "publishedAt": "2026-12-16T18:22:25Z"
+          "publishedAt": "2026-12-17T11:06:15Z"
         },
         {
-          "title": "Ukraine raises $7.7 million for war effort with first-ever sale of seized crypto",
-          "url": "https://www.coindesk.com/business/2026/12/16/ukraine-raises-usd7-7-million-for-war-effort-with-first-ever-sale-of-seized-crypto",
+          "title": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
+          "url": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters",
           "source": "CoinDesk",
-          "publishedAt": "2026-12-16T17:53:34Z"
+          "publishedAt": "2026-12-17T09:38:54Z"
         }
       ]
     }
