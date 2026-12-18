@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T01:37:19.862390Z",
+  "updatedAt": "2026-12-18T08:35:18.804851Z",
   "sections": [
     {
       "id": "macro",
@@ -36,28 +36,28 @@
       "title": "미국 증시",
       "items": [
         {
-          "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
-          "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+          "title": "CD sales are surging — here's why Gen Z are driving a physical music revival",
+          "url": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
           "source": "CNBC",
-          "publishedAt": "2026-12-18T00:00:10Z"
+          "publishedAt": "2026-12-18T07:24:26Z"
         },
         {
-          "title": "Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest",
+          "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
           "url": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
           "source": "MarketWatch",
-          "publishedAt": "2026-12-18T01:08:00Z"
+          "publishedAt": "2026-12-18T02:46:00Z"
         },
         {
-          "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
-          "url": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
+          "title": "Why South Korea’s central bank is staring at a potential strike for the first time in 76 years",
+          "url": "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html",
           "source": "CNBC",
-          "publishedAt": "2026-12-17T23:33:36Z"
+          "publishedAt": "2026-12-18T06:19:28Z"
         },
         {
-          "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
-          "url": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
+          "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+          "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
           "source": "MarketWatch",
-          "publishedAt": "2026-12-18T01:07:00Z"
+          "publishedAt": "2026-12-18T01:45:00Z"
         }
       ]
     },
@@ -66,28 +66,28 @@
       "title": "한국 증시",
       "items": [
         {
-          "title": "한은 지방 이전 반발 확산…팀·부장도 \"즉각 철회하라\"",
-          "url": "https://www.yna.co.kr/view/AKR20261218058000002",
+          "title": "\"한은 독립성, 서울있으면 지켜지고 세종 있다고 무너지는 것 아냐\"",
+          "url": "https://www.yna.co.kr/view/AKR20261218150700063",
           "source": "연합뉴스",
-          "publishedAt": "2026-12-18T01:22:22Z"
+          "publishedAt": "2026-12-18T08:28:03Z"
         },
         {
-          "title": "피클·뮤즈 돌풍에 AI 수혜주 바뀐다…HBM 다음은 서버D램·CPU",
-          "url": "https://www.hankyung.com/article/202612188074i",
+          "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 18일)",
+          "url": "https://www.hankyung.com/article/202612189298i",
           "source": "한국경제",
-          "publishedAt": "2026-12-18T00:42:23Z"
+          "publishedAt": "2026-12-18T07:39:48Z"
         },
         {
-          "title": "한국선급·현대해상·비즐리, 선박 사이버보험 도입 협력",
-          "url": "https://www.yna.co.kr/view/AKR20261218056700051",
+          "title": "노사정, 초광역특구 노동시간·기간제 완화 논의…접점 못 찾아",
+          "url": "https://www.yna.co.kr/view/AKR20261218151000530",
           "source": "연합뉴스",
-          "publishedAt": "2026-12-18T01:19:38Z"
+          "publishedAt": "2026-12-18T08:16:36Z"
         },
         {
-          "title": "\"삼전닉스 20% 이상 오를 것\"…전문가가 손절 만류한 까닭",
-          "url": "https://www.hankyung.com/article/2026121880497",
+          "title": "반등장 주도주, 7번 중 6번 바뀌었다…삼전·하닉 대신 주목할 업종은",
+          "url": "https://www.hankyung.com/article/202612188957i",
           "source": "한국경제",
-          "publishedAt": "2026-12-18T00:38:57Z"
+          "publishedAt": "2026-12-18T07:34:26Z"
         }
       ]
     },
@@ -95,6 +95,18 @@
       "id": "crypto",
       "title": "암호화폐",
       "items": [
+        {
+          "title": "BOJ lifts rates to 31-year high as global tightening picks up. Bitcoin barely budges.",
+          "url": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
+          "source": "CoinDesk",
+          "publishedAt": "2026-12-18T07:52:10Z"
+        },
+        {
+          "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
+          "url": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
+          "source": "CoinDesk",
+          "publishedAt": "2026-12-18T05:30:56Z"
+        },
         {
           "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
           "url": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
@@ -106,18 +118,6 @@
           "url": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
           "source": "CoinDesk",
           "publishedAt": "2026-12-17T20:44:33Z"
-        },
-        {
-          "title": "Coinbase’s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
-          "url": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
-          "source": "CoinDesk",
-          "publishedAt": "2026-12-17T18:00:00Z"
-        },
-        {
-          "title": "Crypto for Advisors: Payments, trust and AI: the year in digital assets",
-          "url": "https://www.coindesk.com/coindesk-indices/2026/12/17/crypto-for-advisors-payments-trust-and-ai-the-year-in-digital-assets",
-          "source": "CoinDesk",
-          "publishedAt": "2026-12-17T16:11:38Z"
         }
       ]
     }
