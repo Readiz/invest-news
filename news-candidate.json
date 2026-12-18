@@ -1,27 +1,33 @@
 {
-  "updatedAt": "2026-12-17T15:15:31.787342Z",
+  "updatedAt": "2026-12-18T01:37:19.862390Z",
   "sections": [
     {
       "id": "macro",
       "title": "매크로",
       "items": [
         {
-          "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
+          "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+          "source": "Federal Reserve",
+          "publishedAt": "2026-12-17T20:30:00Z"
+        },
+        {
+          "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
           "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
           "source": "ECB",
           "publishedAt": "2026-12-17T14:00:00Z"
+        },
+        {
+          "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+          "source": "Federal Reserve",
+          "publishedAt": "2026-12-17T16:00:00Z"
         },
         {
           "title": "Monetary policy decisions",
           "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
           "source": "ECB",
           "publishedAt": "2026-12-17T13:15:00Z"
-        },
-        {
-          "title": "ECB selects design for new euro banknotes",
-          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
-          "source": "ECB",
-          "publishedAt": "2026-12-14T16:40:00Z"
         }
       ]
     },
@@ -30,28 +36,28 @@
       "title": "미국 증시",
       "items": [
         {
-          "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
-          "url": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
+          "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+          "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
           "source": "CNBC",
-          "publishedAt": "2026-12-17T15:11:08Z"
+          "publishedAt": "2026-12-18T00:00:10Z"
         },
         {
-          "title": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
-          "url": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
+          "title": "Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest",
+          "url": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
           "source": "MarketWatch",
-          "publishedAt": "2026-12-17T15:10:00Z"
+          "publishedAt": "2026-12-18T01:08:00Z"
         },
         {
-          "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
-          "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+          "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
+          "url": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
           "source": "CNBC",
-          "publishedAt": "2026-12-17T15:09:51Z"
+          "publishedAt": "2026-12-17T23:33:36Z"
         },
         {
-          "title": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
-          "url": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
+          "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+          "url": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
           "source": "MarketWatch",
-          "publishedAt": "2026-12-17T15:08:00Z"
+          "publishedAt": "2026-12-18T01:07:00Z"
         }
       ]
     },
@@ -60,28 +66,28 @@
       "title": "한국 증시",
       "items": [
         {
-          "title": "HK이노엔, 유럽 47개국에 케이캡 기술수출…7천600억원 규모",
-          "url": "https://www.yna.co.kr/view/AKR20261217186300017",
+          "title": "한은 지방 이전 반발 확산…팀·부장도 \"즉각 철회하라\"",
+          "url": "https://www.yna.co.kr/view/AKR20261218058000002",
           "source": "연합뉴스",
-          "publishedAt": "2026-12-17T11:53:59Z"
+          "publishedAt": "2026-12-18T01:22:22Z"
         },
         {
-          "title": "AI 신사업으로 승부수 던졌는데…네카오 개미 속 타는 이유 [분석+]",
-          "url": "https://www.hankyung.com/article/2026121768026",
+          "title": "피클·뮤즈 돌풍에 AI 수혜주 바뀐다…HBM 다음은 서버D램·CPU",
+          "url": "https://www.hankyung.com/article/202612188074i",
           "source": "한국경제",
-          "publishedAt": "2026-12-17T13:00:02Z"
+          "publishedAt": "2026-12-18T00:42:23Z"
         },
         {
-          "title": "뉴라이즌, UNIST에 청년 창업 발전 기금 5천만원 기탁",
-          "url": "https://www.yna.co.kr/view/AKR20261217180900057",
+          "title": "한국선급·현대해상·비즐리, 선박 사이버보험 도입 협력",
+          "url": "https://www.yna.co.kr/view/AKR20261218056700051",
           "source": "연합뉴스",
-          "publishedAt": "2026-12-17T10:10:47Z"
+          "publishedAt": "2026-12-18T01:19:38Z"
         },
         {
-          "title": "빌 애크먼 “美 주식 터무니없이 싸다”…기술주에 몰리는 저가 매수세 [월가 업&다운]",
-          "url": "https://www.hankyung.com/article/202612177480i",
+          "title": "\"삼전닉스 20% 이상 오를 것\"…전문가가 손절 만류한 까닭",
+          "url": "https://www.hankyung.com/article/2026121880497",
           "source": "한국경제",
-          "publishedAt": "2026-12-17T12:58:22Z"
+          "publishedAt": "2026-12-18T00:38:57Z"
         }
       ]
     },
@@ -90,28 +96,28 @@
       "title": "암호화폐",
       "items": [
         {
-          "title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
-          "url": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
+          "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
+          "url": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
           "source": "CoinDesk",
-          "publishedAt": "2026-12-17T13:00:00Z"
+          "publishedAt": "2026-12-17T21:47:02Z"
         },
         {
-          "title": "Bitcoin's scariest signal is here and it has a bullish history",
-          "url": "https://www.coindesk.com/daybook-us/2026/12/17/bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history",
+          "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
+          "url": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
           "source": "CoinDesk",
-          "publishedAt": "2026-12-17T12:22:17Z"
+          "publishedAt": "2026-12-17T20:44:33Z"
         },
         {
-          "title": "Live updates: Bitcoin reclaims $46,000 as markets go to risk-on mode on Thursday",
-          "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
+          "title": "Coinbase’s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
+          "url": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
           "source": "CoinDesk",
-          "publishedAt": "2026-12-17T11:06:15Z"
+          "publishedAt": "2026-12-17T18:00:00Z"
         },
         {
-          "title": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
-          "url": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters",
+          "title": "Crypto for Advisors: Payments, trust and AI: the year in digital assets",
+          "url": "https://www.coindesk.com/coindesk-indices/2026/12/17/crypto-for-advisors-payments-trust-and-ai-the-year-in-digital-assets",
           "source": "CoinDesk",
-          "publishedAt": "2026-12-17T09:38:54Z"
+          "publishedAt": "2026-12-17T16:11:38Z"
         }
       ]
     }
