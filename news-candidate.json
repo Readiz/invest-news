@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T08:35:18.804851Z",
+  "updatedAt": "2026-12-19T01:28:45.787085Z",
   "sections": [
     {
       "id": "macro",
@@ -12,10 +12,10 @@
           "publishedAt": "2026-12-17T20:30:00Z"
         },
         {
-          "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
-          "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+          "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+          "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
           "source": "ECB",
-          "publishedAt": "2026-12-17T14:00:00Z"
+          "publishedAt": "2026-12-18T14:00:00Z"
         },
         {
           "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
@@ -24,10 +24,10 @@
           "publishedAt": "2026-12-17T16:00:00Z"
         },
         {
-          "title": "Monetary policy decisions",
-          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+          "title": "ECB wage tracker at 2.7% in 2027",
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
           "source": "ECB",
-          "publishedAt": "2026-12-17T13:15:00Z"
+          "publishedAt": "2026-12-18T09:00:00Z"
         }
       ]
     },
@@ -36,28 +36,28 @@
       "title": "미국 증시",
       "items": [
         {
-          "title": "CD sales are surging — here's why Gen Z are driving a physical music revival",
-          "url": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
+          "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+          "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
           "source": "CNBC",
-          "publishedAt": "2026-12-18T07:24:26Z"
-        },
-        {
-          "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
-          "url": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
-          "source": "MarketWatch",
-          "publishedAt": "2026-12-18T02:46:00Z"
-        },
-        {
-          "title": "Why South Korea’s central bank is staring at a potential strike for the first time in 76 years",
-          "url": "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html",
-          "source": "CNBC",
-          "publishedAt": "2026-12-18T06:19:28Z"
+          "publishedAt": "2026-12-18T23:35:23Z"
         },
         {
           "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
           "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
           "source": "MarketWatch",
-          "publishedAt": "2026-12-18T01:45:00Z"
+          "publishedAt": "2026-12-19T00:15:00Z"
+        },
+        {
+          "title": "Jim Cramer’s guide to investing: two lessons every investor should learn",
+          "url": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
+          "source": "CNBC",
+          "publishedAt": "2026-12-18T23:14:06Z"
+        },
+        {
+          "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+          "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "publishedAt": "2026-12-18T23:45:00Z"
         }
       ]
     },
@@ -66,28 +66,28 @@
       "title": "한국 증시",
       "items": [
         {
-          "title": "\"한은 독립성, 서울있으면 지켜지고 세종 있다고 무너지는 것 아냐\"",
-          "url": "https://www.yna.co.kr/view/AKR20261218150700063",
+          "title": "단기 고용 잦은 기업에 고용보험료 최대 40% 할증…법사위 통과",
+          "url": "https://www.yna.co.kr/view/AKR20261219029700530",
           "source": "연합뉴스",
-          "publishedAt": "2026-12-18T08:28:03Z"
+          "publishedAt": "2026-12-19T01:23:50Z"
         },
         {
-          "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 18일)",
-          "url": "https://www.hankyung.com/article/202612189298i",
-          "source": "한국경제",
-          "publishedAt": "2026-12-18T07:39:48Z"
-        },
-        {
-          "title": "노사정, 초광역특구 노동시간·기간제 완화 논의…접점 못 찾아",
-          "url": "https://www.yna.co.kr/view/AKR20261218151000530",
+          "title": "[다음주 경제] 정부 내년 경제 전망은…한은 금융안정 점검도",
+          "url": "https://www.yna.co.kr/view/AKR20261218177800002",
           "source": "연합뉴스",
-          "publishedAt": "2026-12-18T08:16:36Z"
+          "publishedAt": "2026-12-19T00:31:55Z"
         },
         {
-          "title": "반등장 주도주, 7번 중 6번 바뀌었다…삼전·하닉 대신 주목할 업종은",
-          "url": "https://www.hankyung.com/article/202612188957i",
-          "source": "한국경제",
-          "publishedAt": "2026-12-18T07:34:26Z"
+          "title": "기보, 꼬마 과학자 양성·진로체험…지역 상생형 교육기부",
+          "url": "https://www.yna.co.kr/view/AKR20261218028300051",
+          "source": "연합뉴스",
+          "publishedAt": "2026-12-19T00:00:07Z"
+        },
+        {
+          "title": "[민선9기 서울] 유보화 성동구청장 \"성수·왕십리·마장 잇는 경제축 조성\"",
+          "url": "https://www.yna.co.kr/view/AKR20261218114600004",
+          "source": "연합뉴스",
+          "publishedAt": "2026-12-19T00:00:05Z"
         }
       ]
     },
@@ -96,28 +96,28 @@
       "title": "암호화폐",
       "items": [
         {
-          "title": "BOJ lifts rates to 31-year high as global tightening picks up. Bitcoin barely budges.",
-          "url": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
+          "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
+          "url": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
           "source": "CoinDesk",
-          "publishedAt": "2026-12-18T07:52:10Z"
+          "publishedAt": "2026-12-18T23:42:28Z"
         },
         {
-          "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
-          "url": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
+          "title": "Bullish, Equiniti plan to make traditional stocks convertible into digital shares around the clock",
+          "url": "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares",
           "source": "CoinDesk",
-          "publishedAt": "2026-12-18T05:30:56Z"
+          "publishedAt": "2026-12-18T19:09:13Z"
         },
         {
-          "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
-          "url": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
+          "title": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
+          "url": "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization",
           "source": "CoinDesk",
-          "publishedAt": "2026-12-17T21:47:02Z"
+          "publishedAt": "2026-12-18T19:02:37Z"
         },
         {
-          "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
-          "url": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
+          "title": "Bitcoin’s year in summary: More pain, less gain",
+          "url": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain",
           "source": "CoinDesk",
-          "publishedAt": "2026-12-17T20:44:33Z"
+          "publishedAt": "2026-12-18T12:22:40Z"
         }
       ]
     }
