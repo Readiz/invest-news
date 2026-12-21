@@ -1,27 +1,15 @@
 {
-  "updatedAt": "2026-12-20T08:31:34.373110Z",
+  "updatedAt": "2026-12-21T01:26:08.254741Z",
   "sections": [
     {
       "id": "macro",
       "title": "매크로",
       "items": [
         {
-          "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
-          "source": "Federal Reserve",
-          "publishedAt": "2026-12-17T20:30:00Z"
-        },
-        {
           "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
           "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
           "source": "ECB",
           "publishedAt": "2026-12-18T14:00:00Z"
-        },
-        {
-          "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
-          "source": "Federal Reserve",
-          "publishedAt": "2026-12-17T16:00:00Z"
         },
         {
           "title": "ECB wage tracker at 2.7% in 2027",
@@ -36,28 +24,28 @@
       "title": "미국 증시",
       "items": [
         {
-          "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
-          "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+          "title": "OpenAI shuts down experimental model after it creates an AI 'daughter,' organizes a wedding",
+          "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
           "source": "CNBC",
-          "publishedAt": "2026-12-19T18:19:58Z"
+          "publishedAt": "2026-12-21T01:20:40Z"
         },
         {
-          "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-          "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+          "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+          "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
           "source": "MarketWatch",
-          "publishedAt": "2026-12-19T23:00:00Z"
+          "publishedAt": "2026-12-20T17:05:00Z"
         },
         {
-          "title": "You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
-          "url": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html",
+          "title": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
+          "url": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
           "source": "CNBC",
-          "publishedAt": "2026-12-19T15:30:01Z"
+          "publishedAt": "2026-12-20T23:45:53Z"
         },
         {
-          "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-          "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+          "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+          "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
           "source": "MarketWatch",
-          "publishedAt": "2026-12-19T22:00:00Z"
+          "publishedAt": "2026-12-20T16:45:00Z"
         }
       ]
     },
@@ -66,28 +54,28 @@
       "title": "한국 증시",
       "items": [
         {
-          "title": "임광현 \"공공기관 이전은 시대적 소명…한은, 대의 동참하길\"",
-          "url": "https://www.yna.co.kr/view/AKR20261220043200001",
+          "title": "강릉 포남주공1단지, 최고 23층 771세대로 재건축",
+          "url": "https://www.yna.co.kr/view/AKR20261221049300062",
           "source": "연합뉴스",
-          "publishedAt": "2026-12-20T08:26:28Z"
+          "publishedAt": "2026-12-21T01:18:13Z"
         },
         {
-          "title": "VIP는 왜 최대 주주측 지분 60%인 LF를 상대로 주주 행동주의를 개시했나?",
-          "url": "https://www.hankyung.com/article/202612163978i",
+          "title": "일양약품, 놀텍 적응증 추가 임상 결과 수령 소식에 '급등'",
+          "url": "https://www.hankyung.com/article/2026122120426",
           "source": "한국경제",
-          "publishedAt": "2026-12-20T07:53:50Z"
+          "publishedAt": "2026-12-21T00:28:48Z"
         },
         {
-          "title": "韓총리 \"초광역특구법, 상생의 원칙 아래 논의 속도 내겠다\"",
-          "url": "https://www.yna.co.kr/view/AKR20261220042600001",
+          "title": "[경제스냅] KB국민은행, 한려해상공원에 잘피 성체 이식…'3호 바다숲'",
+          "url": "https://www.yna.co.kr/view/AKR20261221049700002",
           "source": "연합뉴스",
-          "publishedAt": "2026-12-20T08:19:04Z"
+          "publishedAt": "2026-12-21T01:17:12Z"
         },
         {
-          "title": "금값 34%나 폭락하자…한은, 13년 만에 결단 내렸다 [투자톡]",
-          "url": "https://www.hankyung.com/article/2026121882356",
+          "title": "석 달 만에 주가 7배 뛰었다…연말 증시 달군 '이 종목'",
+          "url": "https://www.hankyung.com/article/2026122119586",
           "source": "한국경제",
-          "publishedAt": "2026-12-20T07:00:02Z"
+          "publishedAt": "2026-12-21T00:22:26Z"
         }
       ]
     },
@@ -95,6 +83,18 @@
       "id": "crypto",
       "title": "암호화폐",
       "items": [
+        {
+          "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
+          "url": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
+          "source": "CoinDesk",
+          "publishedAt": "2026-12-21T00:22:02Z"
+        },
+        {
+          "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
+          "url": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
+          "source": "CoinDesk",
+          "publishedAt": "2026-12-20T22:21:27Z"
+        },
         {
           "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
           "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
@@ -106,18 +106,6 @@
           "url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
           "source": "CoinDesk",
           "publishedAt": "2026-12-19T13:00:00Z"
-        },
-        {
-          "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
-          "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
-          "source": "CoinDesk",
-          "publishedAt": "2026-12-19T12:39:00Z"
-        },
-        {
-          "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
-          "url": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
-          "source": "CoinDesk",
-          "publishedAt": "2026-12-18T23:42:28Z"
         }
       ]
     }
