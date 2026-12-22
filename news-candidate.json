@@ -1,10 +1,16 @@
 {
-  "updatedAt": "2026-12-22T03:25:33.069159Z",
+  "updatedAt": "2026-12-22T16:00:25.253291Z",
   "sections": [
     {
       "id": "macro",
       "title": "매크로",
       "items": [
+        {
+          "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+          "source": "Federal Reserve",
+          "publishedAt": "2026-12-21T21:00:00Z"
+        },
         {
           "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
           "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
@@ -30,28 +36,28 @@
       "title": "미국 증시",
       "items": [
         {
-          "title": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
-          "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+          "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+          "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
           "source": "CNBC",
-          "publishedAt": "2026-12-22T03:10:35Z"
+          "publishedAt": "2026-12-22T15:59:30Z"
         },
         {
-          "title": "Is it fair to ask a family member for a loan right before Christmas?",
-          "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+          "title": "‘She has no plans for marriage’: My daughter, 39, earns $115,000, lives rent-free — but only has $30,000 for retirement. What should she do?",
+          "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
           "source": "MarketWatch",
-          "publishedAt": "2026-12-22T01:35:00Z"
+          "publishedAt": "2026-12-22T15:31:00Z"
         },
         {
-          "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
-          "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+          "title": "Chip stocks fall after House passes bill tightening AI export controls",
+          "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
           "source": "CNBC",
-          "publishedAt": "2026-12-22T02:53:49Z"
+          "publishedAt": "2026-12-22T15:58:51Z"
         },
         {
-          "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-          "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+          "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+          "url": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
           "source": "MarketWatch",
-          "publishedAt": "2026-12-21T23:45:00Z"
+          "publishedAt": "2026-12-22T15:29:00Z"
         }
       ]
     },
@@ -60,28 +66,28 @@
       "title": "한국 증시",
       "items": [
         {
-          "title": "李대통령 \"못 갚는 한두명까지 악착같이 추심, 일종의 부당이득\"",
-          "url": "https://www.yna.co.kr/view/AKR20261222097500001",
+          "title": "섹타나인, 개인정보 유출 확인…주민번호·카드번호 등 포함",
+          "url": "https://www.yna.co.kr/view/AKR20261222179000030",
           "source": "연합뉴스",
-          "publishedAt": "2026-12-22T03:17:18Z"
+          "publishedAt": "2026-12-22T10:34:26Z"
         },
         {
-          "title": "[오전시황] 반도체 투심 악화에 출렁이는 코스피...전날보다 1.7% 빠졌다",
-          "url": "https://www.hankyung.com/article/202612225109i",
+          "title": "2030 잡아 실적 뛴 '오설록' [한경 프리미엄9 TODAY]",
+          "url": "https://www.hankyung.com/article/2026122261781",
           "source": "한국경제",
-          "publishedAt": "2026-12-22T02:43:49Z"
+          "publishedAt": "2026-12-22T09:03:12Z"
         },
         {
-          "title": "LG생활건강 피지오겔, 피부과 전문의와 '학술 자문단' 발족",
-          "url": "https://www.yna.co.kr/view/AKR20261222093600030",
+          "title": "고흥 육용오리 농장서 고병원성 AI 확진…이번 겨울 13번째",
+          "url": "https://www.yna.co.kr/view/AKR20261222176700030",
           "source": "연합뉴스",
-          "publishedAt": "2026-12-22T03:01:27Z"
+          "publishedAt": "2026-12-22T10:31:01Z"
         },
         {
-          "title": "AI 거품 경고하는 채권시장…오라클·스페이스X 회사채 위험 프리미엄 두 배로",
-          "url": "https://www.hankyung.com/article/202612224939i",
+          "title": "개미들 눈치싸움 시작됐다…내년 주도주 가를 '1월 성적표'",
+          "url": "https://www.hankyung.com/article/2026122261201",
           "source": "한국경제",
-          "publishedAt": "2026-12-22T02:34:41Z"
+          "publishedAt": "2026-12-22T08:50:50Z"
         }
       ]
     },
@@ -90,28 +96,28 @@
       "title": "암호화폐",
       "items": [
         {
-          "title": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
-          "url": "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban",
+          "title": "Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform",
+          "url": "https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform",
           "source": "CoinDesk",
-          "publishedAt": "2026-12-21T20:52:58Z"
+          "publishedAt": "2026-12-22T13:42:49Z"
         },
         {
-          "title": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
-          "url": "https://www.coindesk.com/business/2026/12/21/sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to-blockchain-markets",
+          "title": "Live updates: Bitcoin steady near $45,000 as tech sector stumbles",
+          "url": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles",
           "source": "CoinDesk",
-          "publishedAt": "2026-12-21T20:34:32Z"
+          "publishedAt": "2026-12-22T12:58:36Z"
         },
         {
-          "title": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply",
-          "url": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss",
+          "title": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
+          "url": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
           "source": "CoinDesk",
-          "publishedAt": "2026-12-21T16:45:59Z"
+          "publishedAt": "2026-12-22T12:23:21Z"
         },
         {
-          "title": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
-          "url": "https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security",
+          "title": "BitGo wins $100 million in lawsuit against Galaxy Digital",
+          "url": "https://www.coindesk.com/policy/2026/12/22/bitgo-wins-usd100-million-in-lawsuit-against-galaxy-digital",
           "source": "CoinDesk",
-          "publishedAt": "2026-12-21T13:59:30Z"
+          "publishedAt": "2026-12-22T11:55:12Z"
         }
       ]
     }
