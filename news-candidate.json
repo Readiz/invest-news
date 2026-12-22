@@ -1,15 +1,27 @@
 {
-  "updatedAt": "2026-12-21T09:20:20.541717Z",
+  "updatedAt": "2026-12-22T03:25:33.069159Z",
   "sections": [
     {
       "id": "macro",
       "title": "매크로",
       "items": [
         {
-          "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-          "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+          "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
           "source": "ECB",
-          "publishedAt": "2026-12-18T14:00:00Z"
+          "publishedAt": "2026-12-21T11:00:00Z"
+        },
+        {
+          "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+          "source": "ECB",
+          "publishedAt": "2026-12-21T11:00:00Z"
+        },
+        {
+          "title": "Philip R. Lane: The December 2026 monetary policy decision",
+          "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+          "source": "ECB",
+          "publishedAt": "2026-12-21T00:00:00Z"
         }
       ]
     },
@@ -18,28 +30,28 @@
       "title": "미국 증시",
       "items": [
         {
-          "title": "Treasury yields hold steady as holiday-shortened week begins",
-          "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+          "title": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
+          "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
           "source": "CNBC",
-          "publishedAt": "2026-12-21T08:41:15Z"
+          "publishedAt": "2026-12-22T03:10:35Z"
         },
         {
-          "title": "OpenAI agents hold a virtual wedding and train a ‘daughter’ model — raising alarms about human control",
-          "url": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
+          "title": "Is it fair to ask a family member for a loan right before Christmas?",
+          "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
           "source": "MarketWatch",
-          "publishedAt": "2026-12-21T08:26:00Z"
+          "publishedAt": "2026-12-22T01:35:00Z"
         },
         {
-          "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-          "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+          "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+          "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
           "source": "CNBC",
-          "publishedAt": "2026-12-21T08:28:12Z"
+          "publishedAt": "2026-12-22T02:53:49Z"
         },
         {
-          "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-          "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+          "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+          "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
           "source": "MarketWatch",
-          "publishedAt": "2026-12-21T04:30:00Z"
+          "publishedAt": "2026-12-21T23:45:00Z"
         }
       ]
     },
@@ -48,28 +60,28 @@
       "title": "한국 증시",
       "items": [
         {
-          "title": "창원상의 정영식 회장 취임…\"제조업 부활로 지역경제 재도약\"",
-          "url": "https://www.yna.co.kr/view/AKR20261221066300052",
+          "title": "李대통령 \"못 갚는 한두명까지 악착같이 추심, 일종의 부당이득\"",
+          "url": "https://www.yna.co.kr/view/AKR20261222097500001",
           "source": "연합뉴스",
-          "publishedAt": "2026-12-21T09:00:01Z"
+          "publishedAt": "2026-12-22T03:17:18Z"
         },
         {
-          "title": "회사채 이어 CP 금리까지 치솟아",
-          "url": "https://www.hankyung.com/article/2026122135771",
+          "title": "[오전시황] 반도체 투심 악화에 출렁이는 코스피...전날보다 1.7% 빠졌다",
+          "url": "https://www.hankyung.com/article/202612225109i",
           "source": "한국경제",
-          "publishedAt": "2026-12-21T08:42:47Z"
+          "publishedAt": "2026-12-22T02:43:49Z"
         },
         {
-          "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
-          "url": "https://www.yna.co.kr/view/AKR20261221147700011",
+          "title": "LG생활건강 피지오겔, 피부과 전문의와 '학술 자문단' 발족",
+          "url": "https://www.yna.co.kr/view/AKR20261222093600030",
           "source": "연합뉴스",
-          "publishedAt": "2026-12-21T09:00:00Z"
+          "publishedAt": "2026-12-22T03:01:27Z"
         },
         {
-          "title": "바이오주, 내년에는 진짜로 뜰까 [한경 프리미엄9 TODAY]",
-          "url": "https://www.hankyung.com/article/2026122136161",
+          "title": "AI 거품 경고하는 채권시장…오라클·스페이스X 회사채 위험 프리미엄 두 배로",
+          "url": "https://www.hankyung.com/article/202612224939i",
           "source": "한국경제",
-          "publishedAt": "2026-12-21T08:38:17Z"
+          "publishedAt": "2026-12-22T02:34:41Z"
         }
       ]
     },
@@ -78,28 +90,28 @@
       "title": "암호화폐",
       "items": [
         {
-          "title": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
-          "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why",
+          "title": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
+          "url": "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban",
           "source": "CoinDesk",
-          "publishedAt": "2026-12-21T09:18:10Z"
+          "publishedAt": "2026-12-21T20:52:58Z"
         },
         {
-          "title": "OpenAI pulls plug on AI experiment after bots get married, raise a ‘daughter’",
-          "url": "https://www.coindesk.com/tech/2026/12/21/openai-shuts-down-experimental-ai-after-agents-hold-wedding-train-a-daughter",
+          "title": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
+          "url": "https://www.coindesk.com/business/2026/12/21/sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to-blockchain-markets",
           "source": "CoinDesk",
-          "publishedAt": "2026-12-21T08:45:08Z"
+          "publishedAt": "2026-12-21T20:34:32Z"
         },
         {
-          "title": "Binance says Ukraine is a key market while hedging on 2027 local exchange plans",
-          "url": "https://www.coindesk.com/markets/2026/12/21/binance-says-ukraine-is-a-key-market-while-hedging-on-2027-local-exchange-plans",
+          "title": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply",
+          "url": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss",
           "source": "CoinDesk",
-          "publishedAt": "2026-12-21T05:56:45Z"
+          "publishedAt": "2026-12-21T16:45:59Z"
         },
         {
-          "title": "Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE",
-          "url": "https://www.coindesk.com/tech/2026/12/21/dogecoin-bridge-loses-usd5-million-after-attacker-mints-2-septillion-fake-doge",
+          "title": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
+          "url": "https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security",
           "source": "CoinDesk",
-          "publishedAt": "2026-12-21T05:34:26Z"
+          "publishedAt": "2026-12-21T13:59:30Z"
         }
       ]
     }
