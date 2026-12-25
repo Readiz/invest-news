@@ -1,16 +1,10 @@
 {
-  "updatedAt": "2026-12-24T15:49:02.245757Z",
+  "updatedAt": "2026-12-25T02:41:28.058618Z",
   "sections": [
     {
       "id": "macro",
       "title": "매크로",
       "items": [
-        {
-          "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-          "source": "Federal Reserve",
-          "publishedAt": "2026-12-21T21:00:00Z"
-        },
         {
           "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
           "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
@@ -24,28 +18,28 @@
       "title": "미국 증시",
       "items": [
         {
-          "title": "Business is booming in the year-round Christmas town",
-          "url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
+          "title": "Copper faces a $332 billion mining investment gap even as prices slide",
+          "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
           "source": "CNBC",
-          "publishedAt": "2026-12-24T14:45:10Z"
+          "publishedAt": "2026-12-25T02:26:05Z"
         },
         {
-          "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-          "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+          "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+          "url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
           "source": "MarketWatch",
-          "publishedAt": "2026-12-24T15:45:00Z"
+          "publishedAt": "2026-12-24T22:15:00Z"
         },
         {
-          "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-          "url": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
+          "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+          "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
           "source": "CNBC",
-          "publishedAt": "2026-12-24T14:18:35Z"
+          "publishedAt": "2026-12-25T00:22:25Z"
         },
         {
-          "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
-          "url": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
+          "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+          "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
           "source": "MarketWatch",
-          "publishedAt": "2026-12-24T15:35:00Z"
+          "publishedAt": "2026-12-24T21:15:00Z"
         }
       ]
     },
@@ -54,28 +48,28 @@
       "title": "한국 증시",
       "items": [
         {
-          "title": "[인사] 우리금융그룹",
-          "url": "https://www.yna.co.kr/view/AKR20261224172000002",
+          "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
+          "url": "https://www.yna.co.kr/view/AKR20261225023200011",
           "source": "연합뉴스",
-          "publishedAt": "2026-12-24T12:03:03Z"
+          "publishedAt": "2026-12-25T01:30:00Z"
         },
         {
-          "title": "'빅쇼트' 버리, 브로드컴 샀다…“엔비디아 시대 저물면 최대 수혜”[월가 업&다운]",
-          "url": "https://www.hankyung.com/article/202612251664i",
-          "source": "한국경제",
-          "publishedAt": "2026-12-24T15:09:50Z"
-        },
-        {
-          "title": "국가자격시험 AI부정 검증대상 8천901명 추려…\"의심단계 아냐\"",
-          "url": "https://www.yna.co.kr/view/AKR20261224170600530",
+          "title": "HUG, 부정행위 방지경영시스템 인증…공기업 최초",
+          "url": "https://www.yna.co.kr/view/AKR20261223125300051",
           "source": "연합뉴스",
-          "publishedAt": "2026-12-24T11:44:22Z"
+          "publishedAt": "2026-12-25T00:00:04Z"
         },
         {
-          "title": "AI주 반등에 산타랠리…S&P500, 석 달 만에 2주 연속 상승 눈앞 [월가 업&다운]",
-          "url": "https://www.hankyung.com/article/202612251663i",
-          "source": "한국경제",
-          "publishedAt": "2026-12-24T15:01:40Z"
+          "title": "[경제스냅] 우리금융, 발달장애 미술가 특별전 '우리는 해, 함께 피는 시간'",
+          "url": "https://www.yna.co.kr/view/AKR20261224171300002",
+          "source": "연합뉴스",
+          "publishedAt": "2026-12-25T00:00:00Z"
+        },
+        {
+          "title": "올해 달러 7.9% 뛰었다…4년만 최대 상승률 눈앞",
+          "url": "https://www.yna.co.kr/view/AKR20261225016900009",
+          "source": "연합뉴스",
+          "publishedAt": "2026-12-24T23:59:42Z"
         }
       ]
     },
@@ -84,7 +78,7 @@
       "title": "암호화폐",
       "items": [
         {
-          "title": "Live updates: Bitcoin makes Christmas push for $50,000",
+          "title": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
           "url": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
           "source": "CoinDesk",
           "publishedAt": "2026-12-24T13:17:43Z"
