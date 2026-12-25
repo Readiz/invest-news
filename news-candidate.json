@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T02:41:28.058618Z",
+  "updatedAt": "2026-12-25T15:53:34.581105Z",
   "sections": [
     {
       "id": "macro",
@@ -18,28 +18,28 @@
       "title": "미국 증시",
       "items": [
         {
+          "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+          "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+          "source": "CNBC",
+          "publishedAt": "2026-12-25T12:00:01Z"
+        },
+        {
+          "title": "Is it fair to ask a family member for a loan right before Christmas?",
+          "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "publishedAt": "2026-12-25T14:30:00Z"
+        },
+        {
           "title": "Copper faces a $332 billion mining investment gap even as prices slide",
           "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
           "source": "CNBC",
           "publishedAt": "2026-12-25T02:26:05Z"
         },
         {
-          "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-          "url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-          "source": "MarketWatch",
-          "publishedAt": "2026-12-24T22:15:00Z"
-        },
-        {
-          "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-          "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-          "source": "CNBC",
-          "publishedAt": "2026-12-25T00:22:25Z"
-        },
-        {
           "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
           "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
           "source": "MarketWatch",
-          "publishedAt": "2026-12-24T21:15:00Z"
+          "publishedAt": "2026-12-25T13:30:00Z"
         }
       ]
     },
@@ -48,28 +48,28 @@
       "title": "한국 증시",
       "items": [
         {
-          "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
-          "url": "https://www.yna.co.kr/view/AKR20261225023200011",
+          "title": "與, '세종 이전 반발' 한은 노사에 \"무엇 지키기 위해 죽창 드나\"",
+          "url": "https://www.yna.co.kr/view/AKR20261225047800001",
           "source": "연합뉴스",
-          "publishedAt": "2026-12-25T01:30:00Z"
+          "publishedAt": "2026-12-25T08:01:33Z"
         },
         {
-          "title": "HUG, 부정행위 방지경영시스템 인증…공기업 최초",
-          "url": "https://www.yna.co.kr/view/AKR20261223125300051",
-          "source": "연합뉴스",
-          "publishedAt": "2026-12-25T00:00:04Z"
+          "title": "\"세종 이전\"에도, 한은법 개정 어찌할꼬",
+          "url": "https://www.hankyung.com/article/2026122523571",
+          "source": "한국경제",
+          "publishedAt": "2026-12-25T09:08:43Z"
         },
         {
-          "title": "[경제스냅] 우리금융, 발달장애 미술가 특별전 '우리는 해, 함께 피는 시간'",
-          "url": "https://www.yna.co.kr/view/AKR20261224171300002",
+          "title": "[외환] 원/달러 환율 1,334.1원 보합(15:30 기준가)",
+          "url": "https://www.yna.co.kr/view/AKR20261225043000002",
           "source": "연합뉴스",
-          "publishedAt": "2026-12-25T00:00:00Z"
+          "publishedAt": "2026-12-25T06:44:45Z"
         },
         {
-          "title": "올해 달러 7.9% 뛰었다…4년만 최대 상승률 눈앞",
-          "url": "https://www.yna.co.kr/view/AKR20261225016900009",
-          "source": "연합뉴스",
-          "publishedAt": "2026-12-24T23:59:42Z"
+          "title": "605만원 낼 세금이 275만원으로…D-3 '마지막 기회'",
+          "url": "https://www.hankyung.com/article/2026122523431",
+          "source": "한국경제",
+          "publishedAt": "2026-12-25T09:01:49Z"
         }
       ]
     },
@@ -78,28 +78,28 @@
       "title": "암호화폐",
       "items": [
         {
-          "title": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
-          "url": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
+          "title": "It’s time to update the store-of-value definition in the age of AI and hacking",
+          "url": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
           "source": "CoinDesk",
-          "publishedAt": "2026-12-24T13:17:43Z"
+          "publishedAt": "2026-12-25T15:00:00Z"
         },
         {
-          "title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
-          "url": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next",
+          "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
+          "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
           "source": "CoinDesk",
-          "publishedAt": "2026-12-24T07:41:12Z"
+          "publishedAt": "2026-12-25T14:24:30Z"
         },
         {
-          "title": "Experimental crypto projects are ditching decimals to let miners train AI",
-          "url": "https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai",
+          "title": "The SEC is breaking down the barriers between Wall Street and crypto",
+          "url": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
           "source": "CoinDesk",
-          "publishedAt": "2026-12-24T06:12:18Z"
+          "publishedAt": "2026-12-25T13:00:00Z"
         },
         {
-          "title": "A proposed bitcoin quantum fix could take more than 1% of small balances in fees",
-          "url": "https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees",
+          "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
+          "url": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
           "source": "CoinDesk",
-          "publishedAt": "2026-12-24T05:59:43Z"
+          "publishedAt": "2026-12-25T12:30:00Z"
         }
       ]
     }
