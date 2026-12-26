@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T02:28:57.135108Z",
+  "updatedAt": "2026-12-26T15:02:05.126006Z",
   "sections": [
     {
       "id": "macro",
@@ -18,28 +18,28 @@
       "title": "미국 증시",
       "items": [
         {
-          "title": "AI is accelerating cyberattacks. The playbook looks familiar",
-          "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+          "title": "Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?",
+          "url": "https://www.cnbc.com/make-it/2026/12/26/should-we-leave-nyc-and-raise-our-kids-in-the-countryside.html",
           "source": "CNBC",
-          "publishedAt": "2026-12-25T12:00:01Z"
+          "publishedAt": "2026-12-26T14:06:01Z"
         },
         {
-          "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-          "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+          "title": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
+          "url": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
           "source": "MarketWatch",
-          "publishedAt": "2026-12-25T20:30:00Z"
+          "publishedAt": "2026-12-26T14:04:00Z"
         },
         {
-          "title": "Copper faces a $332 billion mining investment gap even as prices slide",
-          "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+          "title": "Buffett's children remain in control at Berkshire... for now",
+          "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
           "source": "CNBC",
-          "publishedAt": "2026-12-25T02:26:05Z"
+          "publishedAt": "2026-12-26T13:52:10Z"
         },
         {
-          "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-          "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+          "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
+          "url": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
           "source": "MarketWatch",
-          "publishedAt": "2026-12-25T20:12:00Z"
+          "publishedAt": "2026-12-26T13:01:00Z"
         }
       ]
     },
@@ -48,28 +48,28 @@
       "title": "한국 증시",
       "items": [
         {
-          "title": "\"숙박 예약 취소하니 환불액 0원\"…아고다 수수료 고지 논란",
-          "url": "https://www.yna.co.kr/view/AKR20261224156400030",
+          "title": "예보 노조, 공공기관 지방이전 관련 공개토론회 요청",
+          "url": "https://www.yna.co.kr/view/AKR20261226044200002",
           "source": "연합뉴스",
-          "publishedAt": "2026-12-26T02:18:25Z"
+          "publishedAt": "2026-12-26T08:46:30Z"
         },
         {
-          "title": "조선주 리레이팅은 '상선 밖'에서… 엔진·FDC·MASGA가 열쇠",
-          "url": "https://www.hankyung.com/article/202612252257i",
+          "title": "“소형차보다 싼 휴머노이드 등장”…스위스 은행이 내다본 2027년",
+          "url": "https://www.hankyung.com/article/202612263318i",
           "source": "한국경제",
-          "publishedAt": "2026-12-26T00:00:08Z"
+          "publishedAt": "2026-12-26T14:29:04Z"
         },
         {
-          "title": "원룸·오피스텔 거주자 절반, 배달비 무료…수수료 상한제 딜레마",
-          "url": "https://www.yna.co.kr/view/AKR20261225062800030",
+          "title": "李대통령 \"반대 무릅쓰고 필요한 일 하라고 국민이 권한 준 것\"",
+          "url": "https://www.yna.co.kr/view/AKR20261226035700001",
           "source": "연합뉴스",
-          "publishedAt": "2026-12-26T02:08:01Z"
+          "publishedAt": "2026-12-26T05:49:11Z"
         },
         {
-          "title": "트럼프 '칩 통제법' 서명에 삼성전자 배당락까지[다음주 주요변수 미리보기]",
-          "url": "https://www.hankyung.com/article/202612252526i",
+          "title": "20% 오른 현대차 미련 없이 팔더니…개미들 갈아탄 종목 [한경우의 돈 되는 데이터]",
+          "url": "https://www.hankyung.com/article/2026122411216",
           "source": "한국경제",
-          "publishedAt": "2026-12-26T00:00:03Z"
+          "publishedAt": "2026-12-26T08:00:02Z"
         }
       ]
     },
@@ -77,6 +77,12 @@
       "id": "crypto",
       "title": "암호화폐",
       "items": [
+        {
+          "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
+          "url": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
+          "source": "CoinDesk",
+          "publishedAt": "2026-12-26T12:30:00Z"
+        },
         {
           "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
           "url": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
@@ -94,12 +100,6 @@
           "url": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
           "source": "CoinDesk",
           "publishedAt": "2026-12-25T15:00:00Z"
-        },
-        {
-          "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
-          "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
-          "source": "CoinDesk",
-          "publishedAt": "2026-12-25T14:24:30Z"
         }
       ]
     }
