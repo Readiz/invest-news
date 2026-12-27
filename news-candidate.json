@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T15:02:05.126006Z",
+  "updatedAt": "2026-12-27T01:45:00.221861Z",
   "sections": [
     {
       "id": "macro",
@@ -18,28 +18,28 @@
       "title": "미국 증시",
       "items": [
         {
+          "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+          "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+          "source": "CNBC",
+          "publishedAt": "2026-12-26T21:04:40Z"
+        },
+        {
+          "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+          "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "publishedAt": "2026-12-26T19:58:00Z"
+        },
+        {
           "title": "Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?",
           "url": "https://www.cnbc.com/make-it/2026/12/26/should-we-leave-nyc-and-raise-our-kids-in-the-countryside.html",
           "source": "CNBC",
           "publishedAt": "2026-12-26T14:06:01Z"
         },
         {
-          "title": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
-          "url": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
+          "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+          "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
           "source": "MarketWatch",
-          "publishedAt": "2026-12-26T14:04:00Z"
-        },
-        {
-          "title": "Buffett's children remain in control at Berkshire... for now",
-          "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
-          "source": "CNBC",
-          "publishedAt": "2026-12-26T13:52:10Z"
-        },
-        {
-          "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
-          "url": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
-          "source": "MarketWatch",
-          "publishedAt": "2026-12-26T13:01:00Z"
+          "publishedAt": "2026-12-26T19:30:00Z"
         }
       ]
     },
@@ -48,28 +48,28 @@
       "title": "한국 증시",
       "items": [
         {
-          "title": "예보 노조, 공공기관 지방이전 관련 공개토론회 요청",
-          "url": "https://www.yna.co.kr/view/AKR20261226044200002",
+          "title": "대구시, 지산·범물 등 노후 택지지구 18곳 정비 추진",
+          "url": "https://www.yna.co.kr/view/AKR20261227021800053",
           "source": "연합뉴스",
-          "publishedAt": "2026-12-26T08:46:30Z"
+          "publishedAt": "2026-12-27T01:30:04Z"
         },
         {
-          "title": "“소형차보다 싼 휴머노이드 등장”…스위스 은행이 내다본 2027년",
-          "url": "https://www.hankyung.com/article/202612263318i",
+          "title": "고유가에 치이고, 모기업에 밀린 '대한항공' 이젠 뜰까?",
+          "url": "https://www.hankyung.com/article/202612252249i",
           "source": "한국경제",
-          "publishedAt": "2026-12-26T14:29:04Z"
+          "publishedAt": "2026-12-27T00:06:01Z"
         },
         {
-          "title": "李대통령 \"반대 무릅쓰고 필요한 일 하라고 국민이 권한 준 것\"",
-          "url": "https://www.yna.co.kr/view/AKR20261226035700001",
+          "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
+          "url": "https://www.yna.co.kr/view/AKR20261227020800011",
           "source": "연합뉴스",
-          "publishedAt": "2026-12-26T05:49:11Z"
+          "publishedAt": "2026-12-27T01:30:01Z"
         },
         {
-          "title": "20% 오른 현대차 미련 없이 팔더니…개미들 갈아탄 종목 [한경우의 돈 되는 데이터]",
-          "url": "https://www.hankyung.com/article/2026122411216",
+          "title": "배당락 이후 돈 흐름 바뀐다…연말 증시 흔드는 큰손들 [주간전망]",
+          "url": "https://www.hankyung.com/article/2026122402796",
           "source": "한국경제",
-          "publishedAt": "2026-12-26T08:00:02Z"
+          "publishedAt": "2026-12-27T00:00:02Z"
         }
       ]
     },
@@ -77,6 +77,12 @@
       "id": "crypto",
       "title": "암호화폐",
       "items": [
+        {
+          "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
+          "url": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
+          "source": "CoinDesk",
+          "publishedAt": "2026-12-26T17:30:00Z"
+        },
         {
           "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
           "url": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
@@ -94,12 +100,6 @@
           "url": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
           "source": "CoinDesk",
           "publishedAt": "2026-12-25T17:00:00Z"
-        },
-        {
-          "title": "It’s time to update the store-of-value definition in the age of AI and hacking",
-          "url": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
-          "source": "CoinDesk",
-          "publishedAt": "2026-12-25T15:00:00Z"
         }
       ]
     }
