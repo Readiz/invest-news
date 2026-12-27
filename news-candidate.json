@@ -1,22 +1,27 @@
 {
-  "updatedAt": "2026-12-27T01:45:00.221861Z",
+  "updatedAt": "2026-12-27T09:07:54.299641Z",
   "sections": [
     {
       "id": "macro",
       "title": "매크로",
-      "items": [
-        {
-          "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
-          "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
-          "source": "ECB",
-          "publishedAt": "2026-12-24T07:00:00Z"
-        }
-      ]
+      "items": []
     },
     {
       "id": "us",
       "title": "미국 증시",
       "items": [
+        {
+          "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+          "url": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+          "source": "CNBC",
+          "publishedAt": "2026-12-27T06:00:01Z"
+        },
+        {
+          "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+          "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+          "source": "MarketWatch",
+          "publishedAt": "2026-12-27T06:27:00Z"
+        },
         {
           "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
           "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
@@ -28,18 +33,6 @@
           "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
           "source": "MarketWatch",
           "publishedAt": "2026-12-26T19:58:00Z"
-        },
-        {
-          "title": "Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?",
-          "url": "https://www.cnbc.com/make-it/2026/12/26/should-we-leave-nyc-and-raise-our-kids-in-the-countryside.html",
-          "source": "CNBC",
-          "publishedAt": "2026-12-26T14:06:01Z"
-        },
-        {
-          "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-          "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-          "source": "MarketWatch",
-          "publishedAt": "2026-12-26T19:30:00Z"
         }
       ]
     },
@@ -48,28 +41,28 @@
       "title": "한국 증시",
       "items": [
         {
-          "title": "대구시, 지산·범물 등 노후 택지지구 18곳 정비 추진",
-          "url": "https://www.yna.co.kr/view/AKR20261227021800053",
+          "title": "근로자 데리러 캄보디아 간 경주시 공무원, 인신매매 혐의 구금(종합)",
+          "url": "https://www.yna.co.kr/view/AKR20261227039151053",
           "source": "연합뉴스",
-          "publishedAt": "2026-12-27T01:30:04Z"
+          "publishedAt": "2026-12-27T07:18:21Z"
         },
         {
-          "title": "고유가에 치이고, 모기업에 밀린 '대한항공' 이젠 뜰까?",
-          "url": "https://www.hankyung.com/article/202612252249i",
+          "title": "위기에 빠진 회사…경고등은 공시에 먼저 켜진다[돈 되는 공시 읽기]",
+          "url": "https://www.hankyung.com/article/202612274249i",
           "source": "한국경제",
-          "publishedAt": "2026-12-27T00:06:01Z"
+          "publishedAt": "2026-12-27T08:38:25Z"
         },
         {
-          "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
-          "url": "https://www.yna.co.kr/view/AKR20261227020800011",
+          "title": "4분기 서울 오피스텔 오름세 확대…수도권, 상승 전환",
+          "url": "https://www.yna.co.kr/view/AKR20261227043000003",
           "source": "연합뉴스",
-          "publishedAt": "2026-12-27T01:30:01Z"
+          "publishedAt": "2026-12-27T07:05:39Z"
         },
         {
-          "title": "배당락 이후 돈 흐름 바뀐다…연말 증시 흔드는 큰손들 [주간전망]",
-          "url": "https://www.hankyung.com/article/2026122402796",
+          "title": "환율·채권, 하이닉스 분기 배당…원·달러 환율 변수",
+          "url": "https://www.hankyung.com/article/2026122741311",
           "source": "한국경제",
-          "publishedAt": "2026-12-27T00:00:02Z"
+          "publishedAt": "2026-12-27T08:22:12Z"
         }
       ]
     },
