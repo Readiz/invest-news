@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T10:04:30.161332Z",
+  "updatedAt": "2026-12-29T04:18:09.783942Z",
   "sections": [
     {
       "id": "macro",
@@ -11,28 +11,28 @@
       "title": "미국 증시",
       "items": [
         {
-          "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
-          "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+          "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+          "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
           "source": "CNBC",
-          "publishedAt": "2026-12-28T09:51:42Z"
+          "publishedAt": "2026-12-29T03:59:33Z"
         },
         {
-          "title": "Check out the holiday decor of Jonathan Scott’s and Zooey Deschanel’s $9.5 million L.A. home",
-          "url": "https://www.marketwatch.com/story/check-out-the-holiday-decor-of-jonathan-scotts-and-zooey-deschanels-9-5-million-l-a-home-4aa5e4e8?mod=mw_rss_topstories",
+          "title": "We fear our 401(k) will run out — so why do we treat our paychecks as infinite?",
+          "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
           "source": "MarketWatch",
-          "publishedAt": "2026-12-28T10:02:00Z"
+          "publishedAt": "2026-12-29T02:39:00Z"
         },
         {
-          "title": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
-          "url": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
+          "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to the test",
+          "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
           "source": "CNBC",
-          "publishedAt": "2026-12-28T06:00:01Z"
+          "publishedAt": "2026-12-29T03:55:19Z"
         },
         {
-          "title": "Singer James Taylor reveals likely cause of fire that destroyed his Massachusetts home",
-          "url": "https://www.marketwatch.com/story/singer-james-taylor-reveals-likely-cause-of-fire-that-destroyed-his-massachusetts-home-6188b72b?mod=mw_rss_topstories",
+          "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+          "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
           "source": "MarketWatch",
-          "publishedAt": "2026-12-28T09:58:00Z"
+          "publishedAt": "2026-12-29T01:30:00Z"
         }
       ]
     },
@@ -41,28 +41,28 @@
       "title": "한국 증시",
       "items": [
         {
-          "title": "지아이이노베이션, 유한양행에 알레르기치료제 후보 기술이전",
-          "url": "https://www.yna.co.kr/view/AKR20261228155500017",
+          "title": "기획차관 \"내년 재정집행, 민생 어려움 최소화에 초점\"",
+          "url": "https://www.yna.co.kr/view/AKR20261229095000002",
           "source": "연합뉴스",
-          "publishedAt": "2026-12-28T09:54:51Z"
+          "publishedAt": "2026-12-29T04:00:00Z"
         },
         {
-          "title": "내년 만기 회사채 75조…고금리 청구서 비상등",
-          "url": "https://www.hankyung.com/article/2026122865091",
+          "title": "월가 투자 대가들은 지금 무엇을 사고, 무엇을 팔고 있나?",
+          "url": "https://www.hankyung.com/article/202612237937i",
           "source": "한국경제",
-          "publishedAt": "2026-12-28T09:03:50Z"
+          "publishedAt": "2026-12-29T04:08:36Z"
         },
         {
-          "title": "대기업 내년 R&D 채용 축소 전망…'AI 인력 대체' IT서 가속",
-          "url": "https://www.yna.co.kr/view/AKR20261228151900017",
+          "title": "고용보험 기준 '시간'→'소득' 개편…실업급여 보험료율 인상",
+          "url": "https://www.yna.co.kr/view/AKR20261229064100530",
           "source": "연합뉴스",
-          "publishedAt": "2026-12-28T09:52:28Z"
+          "publishedAt": "2026-12-29T03:35:02Z"
         },
         {
-          "title": "[단독] 신동국, 한미약품 주식으로 EB 발행 추진",
-          "url": "https://www.hankyung.com/article/2026122865041",
+          "title": "[오전시황] 개미 '줍줍'에 배당락 이긴 코스피…반도체·바이오 쌍끌이에 5200선 회복",
+          "url": "https://www.hankyung.com/article/202612298141i",
           "source": "한국경제",
-          "publishedAt": "2026-12-28T09:03:11Z"
+          "publishedAt": "2026-12-29T03:09:25Z"
         }
       ]
     },
@@ -70,6 +70,18 @@
       "id": "crypto",
       "title": "암호화폐",
       "items": [
+        {
+          "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
+          "url": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
+          "source": "CoinDesk",
+          "publishedAt": "2026-12-28T20:34:24Z"
+        },
+        {
+          "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
+          "url": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns",
+          "source": "CoinDesk",
+          "publishedAt": "2026-12-28T10:20:49Z"
+        },
         {
           "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
           "url": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
@@ -81,18 +93,6 @@
           "url": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
           "source": "CoinDesk",
           "publishedAt": "2026-12-28T07:54:30Z"
-        },
-        {
-          "title": "Trump names America's most dangerous enemy, and it's the same one early bitcoiners fought",
-          "url": "https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought",
-          "source": "CoinDesk",
-          "publishedAt": "2026-12-28T07:07:51Z"
-        },
-        {
-          "title": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem",
-          "url": "https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem",
-          "source": "CoinDesk",
-          "publishedAt": "2026-12-28T05:31:28Z"
         }
       ]
     }
