@@ -1,38 +1,45 @@
 {
-  "updatedAt": "2026-12-29T16:41:12.074506Z",
+  "updatedAt": "2026-12-30T02:52:41.012716Z",
   "sections": [
     {
       "id": "macro",
       "title": "매크로",
-      "items": []
+      "items": [
+        {
+          "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+          "source": "Federal Reserve",
+          "publishedAt": "2026-12-29T19:00:00Z"
+        }
+      ]
     },
     {
       "id": "us",
       "title": "미국 증시",
       "items": [
         {
-          "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
-          "url": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
+          "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
+          "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
           "source": "CNBC",
-          "publishedAt": "2026-12-29T16:16:00Z"
+          "publishedAt": "2026-12-30T01:46:12Z"
         },
         {
-          "title": "Should I start tax-loss harvesting and sell my mutual funds by Dec. 31? My financial adviser says yes.",
-          "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+          "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+          "url": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
           "source": "MarketWatch",
-          "publishedAt": "2026-12-29T16:35:00Z"
+          "publishedAt": "2026-12-30T01:45:00Z"
         },
         {
-          "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
-          "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+          "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+          "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
           "source": "CNBC",
-          "publishedAt": "2026-12-29T16:12:58Z"
+          "publishedAt": "2026-12-29T23:59:49Z"
         },
         {
-          "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
-          "url": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+          "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
+          "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
           "source": "MarketWatch",
-          "publishedAt": "2026-12-29T16:12:00Z"
+          "publishedAt": "2026-12-30T01:33:00Z"
         }
       ]
     },
@@ -41,28 +48,28 @@
       "title": "한국 증시",
       "items": [
         {
-          "title": "그랜드코리아레저 경영본부장에 김용섭 전 문체부 정책관",
-          "url": "https://www.yna.co.kr/view/AKR20261229178300030",
+          "title": "노란우산, 정보유출 내용 추가 확인…주민번호·여권번호 포함",
+          "url": "https://www.yna.co.kr/view/AKR20261230091051030",
           "source": "연합뉴스",
-          "publishedAt": "2026-12-29T11:09:03Z"
+          "publishedAt": "2026-12-30T02:45:56Z"
         },
         {
-          "title": "“내년엔 AI로 돈 버는 기업 사라”…월가가 꼽은 유망주 10곳[월가 업&다운]",
-          "url": "https://www.hankyung.com/article/202612299526i",
+          "title": "'배터리 공룡' 中에 제동 걸리자…K배터리株 일제히 반등",
+          "url": "https://www.hankyung.com/article/202612300695i",
           "source": "한국경제",
-          "publishedAt": "2026-12-29T13:29:58Z"
+          "publishedAt": "2026-12-30T02:37:16Z"
         },
         {
-          "title": "'876가구 공급' 서울 미아16구역 도심복합사업 무산",
-          "url": "https://www.yna.co.kr/view/AKR20261229174400003",
+          "title": "국고채 금리 일제히 하락…3년물 장중 연 3.507%",
+          "url": "https://www.yna.co.kr/view/AKR20261230091900008",
           "source": "연합뉴스",
-          "publishedAt": "2026-12-29T10:51:26Z"
+          "publishedAt": "2026-12-30T02:44:58Z"
         },
         {
-          "title": "주가는 떨어졌지만 주주 몫은 커진다…SK스퀘어의 '반전 카드' [분석+]",
-          "url": "https://www.hankyung.com/article/2026122994897",
+          "title": "[오전시황] 올 마지막장 삼전·닉스 3%대 약세…코스닥은 1%대 상승",
+          "url": "https://www.hankyung.com/article/202612300688i",
           "source": "한국경제",
-          "publishedAt": "2026-12-29T12:13:01Z"
+          "publishedAt": "2026-12-30T02:25:03Z"
         }
       ]
     },
@@ -70,6 +77,12 @@
       "id": "crypto",
       "title": "암호화폐",
       "items": [
+        {
+          "title": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial",
+          "url": "https://www.coindesk.com/policy/2026/12/29/judge-blocks-u-s-approval-of-single-stock-bets-on-kalshi-coinbase-and-bitnomial",
+          "source": "CoinDesk",
+          "publishedAt": "2026-12-29T19:11:41Z"
+        },
         {
           "title": "Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers",
           "url": "https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers",
@@ -87,12 +100,6 @@
           "url": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin",
           "source": "CoinDesk",
           "publishedAt": "2026-12-29T11:15:28Z"
-        },
-        {
-          "title": "Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins",
-          "url": "https://www.coindesk.com/tech/2026/12/29/crypto-mining-campaign-that-fooled-chatgpt-now-targets-claude-code-and-cursor-logins",
-          "source": "CoinDesk",
-          "publishedAt": "2026-12-29T07:05:23Z"
         }
       ]
     }
