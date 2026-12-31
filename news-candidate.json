@@ -1,10 +1,16 @@
 {
-  "updatedAt": "2026-12-30T17:03:37.128092Z",
+  "updatedAt": "2026-12-31T02:52:27.703905Z",
   "sections": [
     {
       "id": "macro",
       "title": "매크로",
       "items": [
+        {
+          "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+          "source": "Federal Reserve",
+          "publishedAt": "2026-12-30T19:00:00Z"
+        },
         {
           "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
           "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
@@ -18,28 +24,28 @@
       "title": "미국 증시",
       "items": [
         {
-          "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
-          "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+          "title": "China's factory activity contracts for a third straight month",
+          "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
           "source": "CNBC",
-          "publishedAt": "2026-12-30T16:39:00Z"
+          "publishedAt": "2026-12-31T02:42:53Z"
         },
         {
-          "title": "How far is the Fed willing to go to smother inflation? Meeting minutes may offer more clues about the December vote — and the next one.",
-          "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+          "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+          "url": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
           "source": "MarketWatch",
-          "publishedAt": "2026-12-30T16:41:00Z"
+          "publishedAt": "2026-12-31T02:15:00Z"
         },
         {
-          "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
-          "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+          "title": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
+          "url": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
           "source": "CNBC",
-          "publishedAt": "2026-12-30T16:26:04Z"
+          "publishedAt": "2026-12-31T00:24:13Z"
         },
         {
-          "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
-          "url": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+          "title": "My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do?",
+          "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
           "source": "MarketWatch",
-          "publishedAt": "2026-12-30T16:34:00Z"
+          "publishedAt": "2026-12-31T02:00:00Z"
         }
       ]
     },
@@ -48,28 +54,28 @@
       "title": "한국 증시",
       "items": [
         {
-          "title": "맥쿼리인프라, 잠실 스포츠·MICE 사업에 8천억원 투자 약정",
-          "url": "https://www.yna.co.kr/view/AKR20261230180200008",
+          "title": "김용식 인천본부세관장 취임…\"촘촘한 검사체계 구축\"",
+          "url": "https://www.yna.co.kr/view/AKR20261231076900065",
           "source": "연합뉴스",
-          "publishedAt": "2026-12-30T13:26:21Z"
+          "publishedAt": "2026-12-31T02:35:55Z"
         },
         {
-          "title": "월가 기술적 분석 전문가들 “내년 증시 안심하긴 이르다”[월가 업&다운]",
-          "url": "https://www.hankyung.com/article/202612302321i",
+          "title": "1월 자금이 가를 상반기… 'AI'는 이제 선별의 시간",
+          "url": "https://www.hankyung.com/article/202612312917i",
           "source": "한국경제",
-          "publishedAt": "2026-12-30T15:02:12Z"
+          "publishedAt": "2026-12-31T01:39:19Z"
         },
         {
-          "title": "초광역특구 사회적 대화 결국 해 넘겨…주 52시간 특례 평행선",
-          "url": "https://www.yna.co.kr/view/AKR20261230175600530",
+          "title": "정점식 \"조의장, 일몰법 정부 이송 거부…폐지되길 바라나\"",
+          "url": "https://www.yna.co.kr/view/AKR20261231071300001",
           "source": "연합뉴스",
-          "publishedAt": "2026-12-30T11:14:02Z"
+          "publishedAt": "2026-12-31T02:34:32Z"
         },
         {
-          "title": "개미들 버티길 잘했네…\"8만원 주식이 11만원 됐다\" 환호 [분석+]",
-          "url": "https://www.hankyung.com/article/2026123015636",
+          "title": "다음 달, 고려아연·심팩 등 의무보유등록 2.7억주 해제",
+          "url": "https://www.hankyung.com/article/202612313074i",
           "source": "한국경제",
-          "publishedAt": "2026-12-30T13:00:01Z"
+          "publishedAt": "2026-12-31T01:27:40Z"
         }
       ]
     },
@@ -77,6 +83,18 @@
       "id": "crypto",
       "title": "암호화폐",
       "items": [
+        {
+          "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
+          "url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
+          "source": "CoinDesk",
+          "publishedAt": "2026-12-30T21:43:03Z"
+        },
+        {
+          "title": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
+          "url": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low",
+          "source": "CoinDesk",
+          "publishedAt": "2026-12-30T19:32:04Z"
+        },
         {
           "title": "New York says new stablecoin regime meets GENIUS Act standards",
           "url": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
@@ -88,18 +106,6 @@
           "url": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
           "source": "CoinDesk",
           "publishedAt": "2026-12-30T15:11:40Z"
-        },
-        {
-          "title": "Crypto Long & Short: 10 crypto predictions for 2027 and a report card for 2026",
-          "url": "https://www.coindesk.com/coindesk-indices/2026/12/30/crypto-long-and-short-10-crypto-predictions-for-2027-and-a-report-card-for-2026",
-          "source": "CoinDesk",
-          "publishedAt": "2026-12-30T15:00:53Z"
-        },
-        {
-          "title": "Bittensor founder pledges to repay users after reported $36 million TAO hack",
-          "url": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack",
-          "source": "CoinDesk",
-          "publishedAt": "2026-12-30T13:01:01Z"
         }
       ]
     }
