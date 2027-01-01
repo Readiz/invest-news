@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T02:59:14.403638Z",
+  "updatedAt": "2027-01-01T16:50:49.467038Z",
   "sections": [
     {
       "id": "macro",
@@ -24,28 +24,28 @@
       "title": "미국 증시",
       "items": [
         {
-          "title": "Trump hikes Canada auto tariffs to 35%",
-          "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+          "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+          "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
           "source": "CNBC",
-          "publishedAt": "2026-12-31T23:22:08Z"
+          "publishedAt": "2027-01-01T11:00:01Z"
         },
         {
-          "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-          "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+          "title": "My friend of 35 years is obsessed with other people’s money. Should I end our friendship in the New Year?",
+          "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
           "source": "MarketWatch",
-          "publishedAt": "2026-12-31T23:45:00Z"
+          "publishedAt": "2027-01-01T16:01:00Z"
         },
         {
-          "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
-          "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+          "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+          "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
           "source": "CNBC",
-          "publishedAt": "2026-12-31T21:18:13Z"
+          "publishedAt": "2027-01-01T08:05:30Z"
         },
         {
-          "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-          "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+          "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+          "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
           "source": "MarketWatch",
-          "publishedAt": "2026-12-31T23:31:00Z"
+          "publishedAt": "2027-01-01T16:00:00Z"
         }
       ]
     },
@@ -54,28 +54,28 @@
       "title": "한국 증시",
       "items": [
         {
-          "title": "작년 수출 1조2천억달러·세계 4위 반열…12월 역대 최대로 마감(종합2보)",
-          "url": "https://www.yna.co.kr/view/AKR20270101023953003",
+          "title": "테슬라, 모델Y·모델3 가격 최대 170만원 기습 인상",
+          "url": "https://www.yna.co.kr/view/AKR20270101065500003",
           "source": "연합뉴스",
-          "publishedAt": "2027-01-01T02:54:16Z"
+          "publishedAt": "2027-01-01T10:48:43Z"
         },
         {
-          "title": "택시 시장 뒤흔들었던 우버...로보택시 공세에 주가 29% 급락",
-          "url": "https://www.hankyung.com/article/202701014830i",
+          "title": "M7 성적표 열어보니...애플 24% 오를 때 엔비디아 28% 급락",
+          "url": "https://www.hankyung.com/article/202701014911i",
           "source": "한국경제",
-          "publishedAt": "2027-01-01T02:19:32Z"
+          "publishedAt": "2027-01-01T08:24:23Z"
         },
         {
-          "title": "日 대형은행들, AI 해킹 대응해 필요없는 고객정보 폐기하기로",
-          "url": "https://www.yna.co.kr/view/AKR20270101038200073",
+          "title": "[부고] 정남희(기획예산처 자산운용준비단장)씨 모친상",
+          "url": "https://www.yna.co.kr/view/AKR20270101062200002",
           "source": "연합뉴스",
-          "publishedAt": "2027-01-01T02:50:13Z"
+          "publishedAt": "2027-01-01T09:48:47Z"
         },
         {
-          "title": "'-30%' 엔비디아 곡소리 나는데…\"그래도 사라\"는 까닭",
-          "url": "https://www.hankyung.com/article/2027010148677",
+          "title": "SK하이닉스 하루 만에 1조 넘게 팔더니…개미들 돌연 '변심' [한경우의 돈 되는 데이터]",
+          "url": "https://www.hankyung.com/article/2026123130196",
           "source": "한국경제",
-          "publishedAt": "2027-01-01T02:10:17Z"
+          "publishedAt": "2027-01-01T08:00:02Z"
         }
       ]
     },
@@ -83,6 +83,18 @@
       "id": "crypto",
       "title": "암호화폐",
       "items": [
+        {
+          "title": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces",
+          "url": "https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces",
+          "source": "CoinDesk",
+          "publishedAt": "2027-01-01T16:13:16Z"
+        },
+        {
+          "title": "10 outrageous forecasts for 2027",
+          "url": "https://www.coindesk.com/opinion/2027/01/01/10-outrageous-forecasts-for-2027",
+          "source": "CoinDesk",
+          "publishedAt": "2027-01-01T15:46:53Z"
+        },
         {
           "title": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
           "url": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes",
@@ -94,18 +106,6 @@
           "url": "https://www.coindesk.com/coindesk-indices/2026/12/31/crypto-for-advisors-crypto-is-about-to-get-boring-and-that-s-a-good-thing",
           "source": "CoinDesk",
           "publishedAt": "2026-12-31T16:02:11Z"
-        },
-        {
-          "title": "Crypto's center of gravity moves to New York",
-          "url": "https://www.coindesk.com/tokenization/2026/12/30/crypto-s-center-of-gravity-moves-to-new-york",
-          "source": "CoinDesk",
-          "publishedAt": "2026-12-31T15:00:00Z"
-        },
-        {
-          "title": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
-          "url": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out",
-          "source": "CoinDesk",
-          "publishedAt": "2026-12-31T07:29:15Z"
         }
       ]
     }
