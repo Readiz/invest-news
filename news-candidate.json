@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T02:47:57.014550Z",
+  "updatedAt": "2027-01-02T15:36:32.354044Z",
   "sections": [
     {
       "id": "macro",
@@ -18,28 +18,28 @@
       "title": "미국 증시",
       "items": [
         {
-          "title": "Trump says the U.S. has launched airstrikes against Iran",
-          "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+          "title": "Trump says Iran war will continue until U.S. has ‘total victory’",
+          "url": "https://www.cnbc.com/2027/01/02/trump-iran-war-strikes.html",
           "source": "CNBC",
-          "publishedAt": "2027-01-02T01:47:44Z"
+          "publishedAt": "2027-01-02T15:34:55Z"
         },
         {
-          "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
-          "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+          "title": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
+          "url": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
           "source": "MarketWatch",
-          "publishedAt": "2027-01-02T02:26:00Z"
+          "publishedAt": "2027-01-02T15:15:00Z"
         },
         {
-          "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
-          "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+          "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+          "url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
           "source": "CNBC",
-          "publishedAt": "2027-01-01T17:22:10Z"
+          "publishedAt": "2027-01-02T15:22:08Z"
         },
         {
-          "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
-          "url": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+          "title": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
+          "url": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
           "source": "MarketWatch",
-          "publishedAt": "2027-01-01T20:30:00Z"
+          "publishedAt": "2027-01-02T15:15:00Z"
         }
       ]
     },
@@ -48,28 +48,28 @@
       "title": "한국 증시",
       "items": [
         {
-          "title": "[마켓노트] 비정상의 정상화는 물가에서 시작된다",
-          "url": "https://www.yna.co.kr/view/AKR20261230061100980",
+          "title": "[美 이란공격 재개] 정부, 24시간 점검체계 가동…\"시장 급변시 신속 조치\"",
+          "url": "https://www.yna.co.kr/view/AKR20270102067100002",
           "source": "연합뉴스",
-          "publishedAt": "2027-01-02T01:30:03Z"
+          "publishedAt": "2027-01-02T10:03:22Z"
         },
         {
-          "title": "[마이더스] 법인 대표의 1월…개정 세법으로 점검할 3가지",
-          "url": "https://www.yna.co.kr/view/AKR20261230062800980",
-          "source": "연합뉴스",
-          "publishedAt": "2027-01-02T01:30:02Z"
+          "title": "병오년 개미가 쓸어담은 美 지수·단종레 성적표…'희비교차' [이수의 ETF줌인]",
+          "url": "https://www.hankyung.com/article/2026123131516",
+          "source": "한국경제",
+          "publishedAt": "2027-01-02T05:00:03Z"
         },
         {
-          "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
-          "url": "https://www.yna.co.kr/view/AKR20270102031000011",
+          "title": "제28대 중기중앙회장 선거에 6명 후보 등록…내일부터 선거운동",
+          "url": "https://www.yna.co.kr/view/AKR20270102066000030",
           "source": "연합뉴스",
-          "publishedAt": "2027-01-02T01:30:00Z"
+          "publishedAt": "2027-01-02T09:32:45Z"
         },
         {
-          "title": "[바이오사이언스] K바이오, 새해 JP모건 출격…글로벌 확장 승부수",
-          "url": "https://www.yna.co.kr/view/AKR20261231085600017",
-          "source": "연합뉴스",
-          "publishedAt": "2027-01-02T01:00:03Z"
+          "title": "\"올해 투자자의 필승 전략 10가지…AI도 거품 아냐\" [BoA 분석]",
+          "url": "https://www.hankyung.com/article/202612313670i",
+          "source": "한국경제",
+          "publishedAt": "2027-01-02T04:30:01Z"
         }
       ]
     },
@@ -77,6 +77,12 @@
       "id": "crypto",
       "title": "암호화폐",
       "items": [
+        {
+          "title": "Oil surges 10% in weekend trading as U.S., Israel attack Iran",
+          "url": "https://www.coindesk.com/markets/2027/01/02/oil-surges-10-in-weekend-trading-on-hyperliquid-as-u-s-israel-attack-iran",
+          "source": "CoinDesk",
+          "publishedAt": "2027-01-02T13:47:43Z"
+        },
         {
           "title": "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
           "url": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran",
@@ -94,12 +100,6 @@
           "url": "https://www.coindesk.com/opinion/2027/01/01/10-outrageous-forecasts-for-2027",
           "source": "CoinDesk",
           "publishedAt": "2027-01-01T15:46:53Z"
-        },
-        {
-          "title": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
-          "url": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes",
-          "source": "CoinDesk",
-          "publishedAt": "2026-12-31T16:02:46Z"
         }
       ]
     }
